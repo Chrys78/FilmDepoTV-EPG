@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz"
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/Chrys78/FilmDepoTV-EPG/main/cell-fm.xml,https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz"
 
 #EXTINF:-1 tvg-logo="https://shop.idokep.hu/wp-content/uploads/2024/03/idokep_wordmark_logo_lockup_revC.png" group-title="Időjárás",[COLOR deepskyblue][I]Időkép radar[/I][/COLOR]
 https://www.idokep.hu/radar/radar.mp4
@@ -733,5 +733,5 @@ https://s03.diazol.hu:35152/stream
 
 #EXTINF:-1 radio=true tvg-logo="https://nowradio.hu/themes/nowradio/assets/images/logo/logo.png" group-title="Rádió" tvg-name="",Rádió Now
 http://s01.diazol.hu:10070/stream
-#EXTINF:-1 tvg-id="cell-fm" tvg-name="Cell FM" radio="true" group-title="Magyar rádiók",Cell FM
+#EXTINF:-1 radio="true" tvg-id="cell-fm" tvg-name="Cell FM" group-title="Magyar rádiók",Cell FM
 https://stream2.sendfm.com/listen/cell-fm/radio.mp3?type=http
