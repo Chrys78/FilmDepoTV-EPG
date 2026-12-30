@@ -1,0 +1,3 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/Chrys78/FilmDepoTV-EPG/main/cell-fm.xml"
+#EXTINF:-1 tvg-id="cell-fm" tvg-name="Cell FM" radio="true" group-title="Magyar rádiók",Cell FM
+https://stream2.sendfm.com/listen/cell-fm/radio.mp3?type=http

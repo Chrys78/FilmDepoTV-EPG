@@ -1,0 +1,737 @@
+#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz"
+
+#EXTINF:-1 tvg-logo="https://shop.idokep.hu/wp-content/uploads/2024/03/idokep_wordmark_logo_lockup_revC.png" group-title="Időjárás",[COLOR deepskyblue][I]Időkép radar[/I][/COLOR]
+https://www.idokep.hu/radar/radar.mp4
+
+#EXTINF:-1 tvg-id="m1.HD.hu" group-title="Közszolgálati;Hír" tvg-logo="https://foldfelszini-tv.one.hu/sb/image/5128",M1 HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.mediaklikk/?action=resolve&url=mtv1live&mediatype=tv&title=M1
+
+#EXTINF:-1 tvg-id="m2.HD.hu" group-title="Közszolgálati;Gyerek;Kultúra" tvg-logo="https://foldfelszini-tv.one.hu/sb/image/5129",M2 / Petőfi TV HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.mediaklikk/?action=resolve&url=mtv2live&mediatype=tv&title=M2
+
+#EXTINF:-1 tvg-id="M3.hu" group-title="Közszolgálati;Retro" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/M3_HU_logo.png",M3 HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:mimetype=application/x-mpegURL
+plugin://plugin.video.mediaklikk/?action=resolve&url=mtv3live&mediatype=tv&title=M3
+
+#EXTINF:-1 tvg-id="Duna.TV.hu" group-title="Közszolgálati" tvg-logo="https://foldfelszini-tv.one.hu/sb/image/5132",Duna HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.mediaklikk/?action=resolve&url=dunalive&mediatype=tv&title=Duna
+
+#EXTINF:-1 tvg-id="Duna.World.hu" group-title="Közszolgálati;Sport" tvg-logo="https://foldfelszini-tv.one.hu/sb/image/5108",Duna World / M4 Sport + HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.mediaklikk/?action=resolve&url=mtv4plus&mediatype=tv&title=Duna%20World
+
+#EXTINF:-1 tvg-id="m4.hu" group-title="Közszolgálati;Sport" tvg-logo="https://foldfelszini-tv.one.hu/sb/image/5148",M4 Sport HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.mediaklikk/?action=resolve&url=mtv4live&mediatype=tv&title=M4%20Sport
+
+#EXTINF:-1 tvg-id="m5.hu" group-title="Közszolgálati;Kultúra" tvg-logo="https://foldfelszini-tv.one.hu/sb/image/5149",M5 HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.mediaklikk/?action=resolve&url=mtv5live&mediatype=tv&title=M5
+
+#EXTINF:-1 tvg-id="Euronews" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Euronews_Logo_2025.svg/500px-Euronews_Logo_2025.svg.png" ,Euronews 
+plugin://plugin.video.youtube/play/?video_id=jAn7L2Kt32U&quality=1080
+
+#EXTINF:-1 tvg-id="TV2.hu" tvg-logo="https://onlinestream.live/logos/6143.png",TV2
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6143
+ 
+#EXTINF:-1 tvg-id="RTL.hu" tvg-logo="https://onlinestream.live/logos/6141.png",RTL
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6141
+
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Logo_of_the_National_Assembly_%28Hungary%29.svg/500px-Logo_of_the_National_Assembly_%28Hungary%29.svg.png", Országgyűlés
+https://plenaris.parlament.hu:446/edgelive/smil:mkogyplen.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Max4.hu" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Max4_logo.png",MAX4
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=8714
+
+
+#EXTINF:-1 tvg-id="Moziverzum.hu" tvg-logo="https://onlinestream.live/logos/6720.png",Moziverzum
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6720
+
+
+#EXTINF:-1 tvg-id="Prime.hu" tvg-name="Prime" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Izaura.TV.hu" tvg-name="Izaura TV" tvg-logo="https://onlinestream.live/logos/6163.png",Izaura TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6163
+
+#EXTINF:-1 tvg-id="AMC.hu" tvg-name="AMC" tvg-logo="https://onlinestream.live/logos/6652.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6652
+
+#EXTINF:-1 tvg-id="AXN.hu" tvg-name="AXN" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="" tvg-name="AXN Black" tvg-logo="https://onlinestream.live/logos/7154.png",AXN Black
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=7154
+
+#EXTINF:-1 tvg-id="Filmbox.hu" tvg-name="FilmBox" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Film+.hu" tvg-name="Film+" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Cinemax.hu" tvg-name="Cinemax" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Cinemax.2.hu" tvg-name="Cinemax 2" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Epic.Drama.hu" tvg-name="Epic Drama" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Viasat.2.hu" tvg-name="Viasat 2" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Viasat.3.hu" tvg-name="Viasat 3" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Viasat.6.hu" tvg-name="Viasat 6" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Max4.hu" tvg-name="MAX4" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="HBO.hu" tvg-name="HBO" tvg-logo="https://onlinestream.live/logos/7069.png", HBO
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=7069
+
+#EXTINF:-1 tvg-id="HBO.2.hu" tvg-name="HBO 2" tvg-logo="https://onlinestream.live/logos/7158.png", HBO2
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=7158
+
+#EXTINF:-1 tvg-id="HBO.3.hu" tvg-name="HBO 3" tvg-logo="https://onlinestream.live/logos/7159.png", HBO3
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=7159
+
+#EXTINF:-1 tvg-id="TV4.hu" tvg-name="TV4" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="m1.HD.hu" tvg-name="M1" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="m2.HD.hu" tvg-name="M2" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="m4.hu" tvg-name="M4 Sport" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="m5.hu" tvg-name="M5" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Aréna4.hu" tvg-name="Arena4" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Sport1.hu" tvg-name="Sport 1" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Sport2.hu" tvg-name="Sport 2" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Eurosport.HD.hu" tvg-name="Eurosport 1" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Eurosport.2.HD.hu" tvg-name="Eurosport 2" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Discovery.Channel.hu" tvg-name="Discovery Channel" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="History.Channel.hu" tvg-name="History Channel" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Viasat.History.hu" tvg-name="Viasat History" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Viasat.Nature.hu" tvg-name="Viasat Nature" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Viasat.Explore.hu" tvg-name="Viasat Explore" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="BBC.Earth.hu" tvg-name="BBC Earth" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Animal.Planet.HD.hu" tvg-name="Animal Planet" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="National.Geographic.HD.hu" tvg-name="National Geographic" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="National.Geographic.Wild.HD.hu" tvg-name="National Geographic Wild" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Travel.Channel.HD.hu" tvg-name="Travel Channel" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Spektrum.Home.hu" tvg-name="Spektrum Home" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Super.TV2.hu" tvg-name="Super TV2" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="TV.Paprika.hu" tvg-name="TV Paprika" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="OzoneTv.hu" tvg-name="Ozone TV" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+#EXTINF:-1 tvg-id="HGTV.hu" tvg-name="HGTV" tvg-logo="" group-title="Magyar TV",HGTV
+http://141.94.193.53:80/HGTV_HD/index.m3u8
+
+#EXTINF:-1 tvg-id="Muzsika.TV.hu" tvg-name="Muzsika TV" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Minimax.hu" tvg-name="Minimax" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Nick.Jr..hu" tvg-name="Nick Jr" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Cool.TV.hu" tvg-name="Cool TV" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Story4.hu" tvg-name="Story 4" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Film4.hu" tvg-name="Film4" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Film.Café.hu" tvg-name="Film Café" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Galaxy4.hu" tvg-name="Galaxy 4" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="RTL.hu" tvg-name="RTL" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="RTL.KETTŐ.hu" tvg-name="RTL KETTŐ" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="RTL.GOLD.hu" tvg-name="RTL GOLD" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="RTL.HÁROM.hu" tvg-name="RTL HÁROM" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="RTL.OTTHON.hu" tvg-name="RTL OTHON" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Sorozat+.hu" tvg-name="Sorozat+" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Film.Mánia.hu" tvg-name="Film Mánia" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="LifeTv.hu" tvg-name="Life TV" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Mozi+.hu" tvg-name="Mozi+" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Jocky.TV.hu" tvg-name="Jocky TV" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="ATV.SPIRIT.hu" tvg-name="ATV Spirit" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="ATV.hu" tvg-name="ATV" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Duna.TV.hu" tvg-name="Duna" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="TV2.hu" tvg-name="TV2" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="HIR.TV.hu" tvg-name="Hír TV" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Euronews.hu" tvg-name="Euronews" tvg-logo="https://onlinestream.live/logos/6704.png",Prime
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.use_ffmpeg=true
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Kodi&Accept=*/*
+#KODIPROP:inputstream.adaptive.max_bandwidth=0
+plugin://plugin.video.onlinestream.hu/?action=tv_stream_list&station_id=6704
+
+#EXTINF:-1 tvg-id="Balaton.TV.hu" tvg-logo="https://onlinestream.live/logos/5913.png", Balaton tv
+https://stream.iptvservice.eu:443/hls/balatontv.m3u8
+
+#EXTINF:-1 tvg-id="tvkeszthely.hu" tvg-logo="https://tvkeszthely.hu/hir_pics/28948_nagykep.jpg", TV Keszthely
+https://cloudfront44.lexanetwork.com:1344/freerelay/keszthelyivtv.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ubZMeQv.jpg",PBS Kids
+https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8
+
+#EXTINF:-1  tvg-logo="https://i1.sndcdn.com/artworks-000662015026-venc9f-t500x500.jpg",Kronehit TV
+https://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7b/Retro_Music_TV_logo.png", RETRO 
+http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/2400/files/2023/03/zrock-logo-500x300-1.png", Rock
+http://h6.cdntv.online/hls/y9nmdvbth8/1400.m3u8
+
+#EXTINF:-1 tvg-logo="https://onlinestat.hu/logos/1981.png" tvg-id="" group-title="", Katolikus EWTN
+https://hls.iptvservice.eu:443/hls/ewtn-hd.m3u8 
+
+#EXTINF:-1 tvg-logo="https://onlinestream.live/logos/6626.png",Gólya TV
+https://stream.streaming4u.hu:443/GolyaTV/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://2010-2014.kormany.hu/download/4/38/a0000/20101118_Parlament_pel_496.jpg",Országgyülés
+https://plenaris.parlament.hu:446/edgelive/smil:mkogyplen.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://t3.ftcdn.net/jpg/03/13/24/94/360_F_313249442_rVaztYCo9u5FOKtxWWGtKgw38AVvt7Qb.jpg", Tennis 1
+https://tennischannel-int-samsunguk.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://t3.ftcdn.net/jpg/03/13/24/94/360_F_313249442_rVaztYCo9u5FOKtxWWGtKgw38AVvt7Qb.jpg", Tennis 2
+https://d3qg0hadt0dkov.cloudfront.net/amgtennisus/playlist1080_p.m3u8
+
+#EXTINF:-1 tvg-logo="https://streamstak.com/billiardtv/wp-content/uploads/sites/2/2024/04/billiardtv-logo-yellow.png", BILLIÁRD TV
+https://1621590671.rsc.cdn77.org/HLS/BILLIARDTV_SCTE.m3u8
+
+#EXTINF:-1 tvg-logo="https://logohistory.net/wp-content/uploads/2023/05/Real-Madrid-Logo.png", RealMadrid tv
+https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.pinimg.com/736x/e9/6d/55/e96d55f1ca02de0ca45c6d289529fa59.jpg", RedBull TV
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.vecteezy.com/system/resources/previews/036/493/516/non_2x/motor-racing-logo-design-template-vector.jpg", Motor Racing
+https://dai.google.com/linear/hls/event/qI1pC-R_Sma0bVLVjaEOtw/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/82/Canal_Motor.jpg?20141228235547", Canal Motor
+http://digicom.hls.iptvdc.com/canalmotor/index.m3u8
+
+#EXTINF:-1 group-title="XXX" tvg-logo="https://dummyimage.com/300x200/000/fff&text=Metart" ,[COLOR red]Metart[/COLOR]
+http://x3c1rsvw.ottclub.xyz/iptv/F5BM9GXMAPYBDK/6233/index.m3u8
+
+#EXTINF:-1 group-title="XXX" tvg-logo="https://dummyimage.com/300x200/000/fff&text=R E D  X X X" ,[COLOR red]R E D  X X X [/COLOR]
+http://x3c1rsvw.ottclub.xyz/iptv/F5BM9GXMAPYBDK/6281/index.m3u8
+
+#EXTINF:-1 group-title="XXX" tvg-logo="https://dummyimage.com/300x200/000/fff&text=S u p e r  O n e" ,[COLOR red]S u p e r O n e[/COLOR]
+http://x3c1rsvw.ottclub.xyz/iptv/F5BM9GXMAPYBDK/6298/index.m3u8
+
+#EXTINF:-1 group-title="XXX" tvg-logo="https://dummyimage.com/300x200/000/fff&text=V I X E N" ,[COLOR red]V I X E N[/COLOR]
+http://x3c1rsvw.ottclub.xyz/iptv/F5BM9GXMAPYBDK/6265/index.m3u8
+
+#EXTINF:-1 group-title="XXX" tvg-logo="https://dummyimage.com/300x200/000/fff&text=R E D  L I P S" ,[COLOR red]R E D  L I P S[/COLOR]
+http://x3c1rsvw.ottclub.xyz/iptv/F5BM9GXMAPYBDK/6271/index.m3u8
+
+#EXTINF:-1 group-title="XXX" tvg-logo="https://dummyimage.com/300x200/000/fff&text=X X X max" ,[COLOR red]X X X Max[/COLOR]
+http://x3c1rsvw.ottclub.xyz/iptv/F5BM9GXMAPYBDK/6286/index.m3u8
+
+#EXTINF:-1 group-title="XXX" tvg-logo="https://dummyimage.com/300x200/000/fff&text=E R O X HD" ,[COLOR red]E R O X   H D[/COLOR]
+http://x3c1rsvw.ottclub.xyz/iptv/F5BM9GXMAPYBDK/6296/index.m3u8
+
+#EXTINF:-1 group-title="XXX" tvg-logo="https://dummyimage.com/300x200/000/fff&text=LEO HD" ,[COLOR red]L E O   H D[/COLOR]
+http://x3c1rsvw.ottclub.xyz/iptv/F5BM9GXMAPYBDK/6272/index.m3u8
+
+#EXTINF:-1 group-title="XXX" tvg-logo="https://dummyimage.com/300x200/000/fff&text=Red Lips HD" ,[COLOR red]R e D  L i p s  H D[/COLOR]
+http://x3c1rsvw.ottclub.xyz/iptv/F5BM9GXMAPYBDK/6271/index.m3u8
+
+#EXTINF:-1 group-title="XXX" tvg-logo="https://dummyimage.com/300x200/000/fff&text=Hustler" ,[COLOR red]H u s t l e r[/COLOR]
+http://x3c1rsvw.ottclub.xyz/iptv/F5BM9GXMAPYBDK/9065/index.m3u8
+
+#EXTINF:-1 group-title="XXX" tvg-logo="https://dummyimage.com/300x200/000/fff&text=VENUS" ,[COLOR red]V e n u s [/COLOR]
+http://181.13.252.102:8000/play/a033/index.m3u8
+
+#EXTINF:-1 radio=true tvg-logo="https://media1.hu/wp-content/uploads/2019/07/rocker_radio.jpg" group-title="Rádió" tvg-name="",ROCKER RÁDIÓ 
+http://rockerradio.online/live.mp3
+
+#EXTINF:-1 radio=true tvg-logo="https://static.mytuner.mobi/media/tvos_radios/4r8fbc3gj2kv.jpg" group-title="Rádió" tvg-name="",MEGADANCE RÁDIÓ 
+https://gamershouse.hu:8080/livemega.mp3
+
+#EXTINF:-1 radio=true tvg-logo="https://www.magyarmulatosradio.eu/images/logo.png" group-title="Rádió" tvg-name="",Magyar Múlatos Rádió 
+http://cast3.my-control-panel.com:8451/live
+
+#EXTINF:-1 radio=true tvg-logo="https://static.mytuner.mobi/media/tvos_radios/711/radio-comedy.fa78c56d.png", [COLOR green]---RÁDIÓ COMEDY---[/COLOR]
+https://a7.asurahosting.com:8430/radio.mp3
+
+#EXTINF:-1 radio=true tvg-id="MR1-Kossuth.hu" tvg-logo="https://upload.wikimedia.org/wikipedia/hu/thumb/6/69/Mr1.png/500px-Mr1.png" group-title="Rádió" tvg-name="", Kossuth rádió
+https://icast.connectmedia.hu/4736/mr1.mp3
+
+#EXTINF:-1 radio=true tvg-id="MR2-Petőfi.hu" tvg-logo="https://upload.wikimedia.org/wikipedia/hu/thumb/0/0c/MR2-Pet%C5%91fi.png/500px-MR2-Pet%C5%91fi.png" group-title="Rádió" tvg-name="", Petőfi rádió
+https://icast.connectmedia.hu/4738/mr2.mp3
+
+#EXTINF:-1 radio=true tvg-id="MR6-Dankó.hu" tvg-logo="https://onlinestream.live/logos/1706.png" group-title="Rádió" tvg-name="", Dankó rádió
+https://icast.connectmedia.hu/4748/mr7.mp3
+
+#EXTINF:-1 radio=true tvg-id="Danubius.hu" tvg-logo="https://onlinestream.live/logos/5986.png" group-title="Rádió" tvg-name="", Danubius rádió
+https://stream.danubiusradio.hu:443/danubius_192k
+
+#EXTINF:-1 radio=true tvg-id="Retrorádió.hu" tvg-logo="https://onlinestream.live/logos/6204.png" group-title="Rádió" tvg-name="", Retro Rádió
+https://icast.connectmedia.hu/5001/live.mp3
+
+#EXTINF:-1 radio=true tvg-logo="https://myonlineradio.hu/public/uploads/radio_img/superdj-radio/play_250_250.webp" group-title="Rádió" tvg-name="", SuperDj Rádió
+https://s03.diazol.hu:35152/stream
+
+#EXTINF:-1 radio=true tvg-logo="https://nowradio.hu/themes/nowradio/assets/images/logo/logo.png" group-title="Rádió" tvg-name="",Rádió Now
+http://s01.diazol.hu:10070/stream
+#EXTINF:-1 tvg-id="cell-fm" tvg-name="Cell FM" radio="true" group-title="Magyar rádiók",Cell FM
+https://stream2.sendfm.com/listen/cell-fm/radio.mp3?type=http

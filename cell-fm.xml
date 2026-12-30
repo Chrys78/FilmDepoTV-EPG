@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
+  <channel id="cell-fm">
+    <display-name>Cell FM</display-name>
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/fb758dc6f2928b10dadceb99-1798613302.jpg" />
+  </channel>
+  <programme start="20261230220516 +0000" stop="20261230220823 +0000" channel="cell-fm">
+    <title lang="hu">Cutting Shapes</title>
+    <sub-title lang="hu">Don Diablo</sub-title>
+  </programme>
+</tv>
