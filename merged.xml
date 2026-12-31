@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/9db00fa4a041af462bf93a846dd30cdb.jpg" />
+    <icon src="https://sendfm.com/luister/cell-fm" />
   </channel>
-  <programme start="20261231143753 +0000" stop="20261231144006 +0000" channel="cell-fm">
-    <title lang="hu">Loi – Get Lucky</title>
-    <sub-title lang="hu">Loi</sub-title>
-  </programme>
   <programme start="20261231144006 +0000" stop="20261231144246 +0000" channel="cell-fm">
     <title lang="hu">Tóth Abigel x Akcent – Sugar Daddy</title>
     <sub-title lang="hu">Tóth Abigel x Akcent</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">FLM – Ráncok a szemem alatt</title>
     <sub-title lang="hu">FLM</sub-title>
   </programme>
-  <programme start="20261231145020 +0000" stop="20261231145249 +0000" channel="cell-fm">
+  <programme start="20261231145020 +0000" stop="20261231145254 +0000" channel="cell-fm">
     <title lang="hu">BAYZI x Lendy – ÉJFÉL</title>
     <sub-title lang="hu">BAYZI x Lendy</sub-title>
   </programme>
-  <programme start="20261231145249 +0000" stop="20261231145600 +0000" channel="cell-fm">
+  <programme start="20261231145254 +0000" stop="20261231145553 +0000" channel="cell-fm">
     <title lang="hu">Manuel – Celica</title>
     <sub-title lang="hu">Manuel</sub-title>
+  </programme>
+  <programme start="20261231145553 +0000" stop="20261231150036 +0000" channel="cell-fm">
+    <title lang="hu">majka , curtis , nika – szavak nélkül</title>
+    <sub-title lang="hu">majka , curtis , nika</sub-title>
   </programme>
 </tv>
