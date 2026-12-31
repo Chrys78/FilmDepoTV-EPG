@@ -1,4 +1,4 @@
-name: Cell FM EPG frissites
+name: Cell FM es magyar EPG frissites
 
 on:
   schedule:
@@ -23,10 +23,13 @@ jobs:
       - name: Cell FM XMLTV frissitese
         run: python cell-fm-epg.py
 
-      - name: Valtozasok mentese
+      - name: Magyar es Cell FM EPG osszefuzese
+        run: python merge-epg.py
+
+      - name: XMLTV fajlok mentese
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add cell-fm.xml
-          git diff --cached --quiet || git commit -m "Update Cell FM EPG"
+          git add cell-fm.xml merged.xml
+          git diff --cached --quiet || git commit -m "Update merged Hungarian and Cell FM EPG"
           git push

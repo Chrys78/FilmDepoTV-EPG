@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://raw.githubusercontent.com/Chrys78/FilmDepoTV-EPG/main/cell-fm.xml,https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz"
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/Chrys78/FilmDepoTV-EPG/main/merged.xml"
 
 #EXTINF:-1 tvg-logo="https://shop.idokep.hu/wp-content/uploads/2024/03/idokep_wordmark_logo_lockup_revC.png" group-title="Időjárás",[COLOR deepskyblue][I]Időkép radar[/I][/COLOR]
 https://www.idokep.hu/radar/radar.mp4
