@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/12ad0fa0e60088ae2719334fe0fd3df6.jpg" />
+    <icon src="https://sendfm.com/hoes/26392fa93bcf3f4189f36ee5548a74f2.jpg" />
   </channel>
-  <programme start="20261231163609 +0000" stop="20261231163836 +0000" channel="cell-fm">
-    <title lang="hu">Nagy Bogi x DESH – Jól leszek újra</title>
-    <sub-title lang="hu">Nagy Bogi x DESH</sub-title>
-  </programme>
   <programme start="20261231163836 +0000" stop="20261231164257 +0000" channel="cell-fm">
     <title lang="hu">OneRepublic – Counting Stars</title>
     <sub-title lang="hu">OneRepublic</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Ewing x Akan – Moretti</title>
     <sub-title lang="hu">Ewing x Akan</sub-title>
   </programme>
-  <programme start="20261231164858 +0000" stop="20261231165257 +0000" channel="cell-fm">
+  <programme start="20261231164858 +0000" stop="20261231165302 +0000" channel="cell-fm">
     <title lang="hu">Ashe – Stop The Wedding!</title>
     <sub-title lang="hu">Ashe</sub-title>
   </programme>
-  <programme start="20261231165257 +0000" stop="20261231165538 +0000" channel="cell-fm">
+  <programme start="20261231165302 +0000" stop="20261231165537 +0000" channel="cell-fm">
     <title lang="hu">Gombkötő Sára – Ne Hívj Haza</title>
     <sub-title lang="hu">Gombkötő Sára</sub-title>
+  </programme>
+  <programme start="20261231165537 +0000" stop="20261231165853 +0000" channel="cell-fm">
+    <title lang="hu">TNT – Ugye, itt alszol?</title>
+    <sub-title lang="hu">TNT</sub-title>
   </programme>
 </tv>
