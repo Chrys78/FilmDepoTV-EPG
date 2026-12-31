@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/dd6f9ad911e230ea751a5c400888f70d.jpg" />
+    <icon src="https://sendfm.com/hoes/881850ca7ea0010e241990d771346b8a.jpg" />
   </channel>
-  <programme start="20261231174059 +0000" stop="20261231174352 +0000" channel="cell-fm">
-    <title lang="hu">Hurts – Wonderful Life '25</title>
-    <sub-title lang="hu">Hurts</sub-title>
-  </programme>
   <programme start="20261231174352 +0000" stop="20261231174619 +0000" channel="cell-fm">
     <title lang="hu">Make The Girls Dance Records – HUGEL, French Montana, David Guetta, Aidan Martin - Shine</title>
     <sub-title lang="hu">Make The Girls Dance Records</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Tarány Tamás – Most így a jó</title>
     <sub-title lang="hu">Tarány Tamás</sub-title>
   </programme>
-  <programme start="20261231175228 +0000" stop="20261231175555 +0000" channel="cell-fm">
+  <programme start="20261231175228 +0000" stop="20261231175600 +0000" channel="cell-fm">
     <title lang="hu">Fiesta – Bonita</title>
     <sub-title lang="hu">Fiesta</sub-title>
   </programme>
-  <programme start="20261231175555 +0000" stop="20261231180104 +0000" channel="cell-fm">
+  <programme start="20261231175600 +0000" stop="20261231180102 +0000" channel="cell-fm">
     <title lang="hu">Neoton Família – Kétszázhúsz felett</title>
     <sub-title lang="hu">Neoton Família</sub-title>
+  </programme>
+  <programme start="20261231180102 +0000" stop="20261231180559 +0000" channel="cell-fm">
+    <title lang="hu">Eminem – Houdini</title>
+    <sub-title lang="hu">Eminem</sub-title>
   </programme>
 </tv>
