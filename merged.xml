@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/29bb86b34acbd41acc1ce3e1-1798708454.jpg" />
+    <icon src="https://sendfm.com/luister/cell-fm" />
   </channel>
-  <programme start="20261231200832 +0000" stop="20261231201223 +0000" channel="cell-fm">
-    <title lang="hu">Zséda – A szürke patás</title>
-    <sub-title lang="hu">Zséda</sub-title>
-  </programme>
   <programme start="20261231201223 +0000" stop="20261231201523 +0000" channel="cell-fm">
     <title lang="hu">Emir Can İğrek – Kor</title>
     <sub-title lang="hu">Emir Can İğrek</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Plastikhead feat. Gáspár Laci – A szeretet él</title>
     <sub-title lang="hu">Plastikhead feat. Gáspár Laci</sub-title>
   </programme>
-  <programme start="20261231202141 +0000" stop="20261231202501 +0000" channel="cell-fm">
+  <programme start="20261231202141 +0000" stop="20261231202506 +0000" channel="cell-fm">
     <title lang="hu">Carrapicho – Chiki Chiki Ta</title>
     <sub-title lang="hu">Carrapicho</sub-title>
   </programme>
-  <programme start="20261231202501 +0000" stop="20261231202906 +0000" channel="cell-fm">
+  <programme start="20261231202506 +0000" stop="20261231202904 +0000" channel="cell-fm">
     <title lang="hu">José Feliciano – Por Qué Te Tengo Que Olvidar?</title>
     <sub-title lang="hu">José Feliciano</sub-title>
+  </programme>
+  <programme start="20261231202904 +0000" stop="20261231203142 +0000" channel="cell-fm">
+    <title lang="hu">Sia – Showman</title>
+    <sub-title lang="hu">Sia</sub-title>
   </programme>
 </tv>
