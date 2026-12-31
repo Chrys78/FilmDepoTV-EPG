@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/luister/cell-fm" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/23ba0a613f8834fd163357aa-1798538876.jpg" />
   </channel>
-  <programme start="20261231144006 +0000" stop="20261231144246 +0000" channel="cell-fm">
-    <title lang="hu">Tóth Abigel x Akcent – Sugar Daddy</title>
-    <sub-title lang="hu">Tóth Abigel x Akcent</sub-title>
-  </programme>
   <programme start="20261231144246 +0000" stop="20261231144642 +0000" channel="cell-fm">
     <title lang="hu">Emergency House – Dübörög a ház</title>
     <sub-title lang="hu">Emergency House</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">BAYZI x Lendy – ÉJFÉL</title>
     <sub-title lang="hu">BAYZI x Lendy</sub-title>
   </programme>
-  <programme start="20261231145254 +0000" stop="20261231145553 +0000" channel="cell-fm">
+  <programme start="20261231145254 +0000" stop="20261231145558 +0000" channel="cell-fm">
     <title lang="hu">Manuel – Celica</title>
     <sub-title lang="hu">Manuel</sub-title>
   </programme>
-  <programme start="20261231145553 +0000" stop="20261231150036 +0000" channel="cell-fm">
+  <programme start="20261231145558 +0000" stop="20261231150031 +0000" channel="cell-fm">
     <title lang="hu">majka , curtis , nika – szavak nélkül</title>
     <sub-title lang="hu">majka , curtis , nika</sub-title>
+  </programme>
+  <programme start="20261231150031 +0000" stop="20261231150357 +0000" channel="cell-fm">
+    <title lang="hu">Selena Gomez – Wolves</title>
+    <sub-title lang="hu">Selena Gomez</sub-title>
   </programme>
 </tv>
