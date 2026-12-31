@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/40229062c5d4472bae387eed42cc4041.jpg" />
+    <icon src="https://sendfm.com/hoes/a913cd06eca1c0830bff6819ada7c88a.jpg" />
   </channel>
-  <programme start="20261231204437 +0000" stop="20261231204809 +0000" channel="cell-fm">
-    <title lang="hu">Dj Szatmári feat Jucus – Égess el</title>
-    <sub-title lang="hu">Dj Szatmári feat Jucus</sub-title>
-  </programme>
   <programme start="20261231204809 +0000" stop="20261231205102 +0000" channel="cell-fm">
     <title lang="hu">Alex Kenji – Bambole</title>
     <sub-title lang="hu">Alex Kenji</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">Jennifer Lopez – I'm Into You ft. Lil Wayne</title>
     <sub-title lang="hu">Jennifer Lopez</sub-title>
   </programme>
-  <programme start="20261231205851 +0000" stop="20261231210223 +0000" channel="cell-fm">
+  <programme start="20261231205851 +0000" stop="20261231210227 +0000" channel="cell-fm">
     <title lang="hu">DR BRS X Fekete Vonat feat. Halott Pénz – Hol van az a lány</title>
     <sub-title lang="hu">DR BRS X Fekete Vonat feat. Halott Pénz</sub-title>
   </programme>
-  <programme start="20261231210223 +0000" stop="20261231210632 +0000" channel="cell-fm">
+  <programme start="20261231210227 +0000" stop="20261231210625 +0000" channel="cell-fm">
     <title lang="hu">4 F Club – Balatoni Láz</title>
     <sub-title lang="hu">4 F Club</sub-title>
+  </programme>
+  <programme start="20261231210625 +0000" stop="20261231211110 +0000" channel="cell-fm">
+    <title lang="hu">Republic – 67-es út</title>
+    <sub-title lang="hu">Republic</sub-title>
   </programme>
 </tv>
