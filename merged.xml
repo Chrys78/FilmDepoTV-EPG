@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/715cab5278ddf192a9baf336ddfeb6f3.jpg" />
+    <icon src="https://sendfm.com/hoes/d4542acf4ee76197c135f62f2a5ffece.jpg" />
   </channel>
-  <programme start="20261231191849 +0000" stop="20261231192256 +0000" channel="cell-fm">
-    <title lang="hu">ÁKOS – KERESEM AZ UTAM</title>
-    <sub-title lang="hu">ÁKOS</sub-title>
-  </programme>
   <programme start="20261231192256 +0000" stop="20261231192610 +0000" channel="cell-fm">
     <title lang="hu">ValMar feat. Szikora Robi – Úristen</title>
     <sub-title lang="hu">ValMar feat. Szikora Robi</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Khaled – C'est La Vie</title>
     <sub-title lang="hu">Khaled</sub-title>
   </programme>
-  <programme start="20261231193247 +0000" stop="20261231193650 +0000" channel="cell-fm">
+  <programme start="20261231193247 +0000" stop="20261231193655 +0000" channel="cell-fm">
     <title lang="hu">La Bouche – You Won't Forget Me</title>
     <sub-title lang="hu">La Bouche</sub-title>
   </programme>
-  <programme start="20261231193650 +0000" stop="20261231194039 +0000" channel="cell-fm">
+  <programme start="20261231193655 +0000" stop="20261231194037 +0000" channel="cell-fm">
     <title lang="hu">Eldorado – Holnapután</title>
     <sub-title lang="hu">Eldorado</sub-title>
+  </programme>
+  <programme start="20261231194037 +0000" stop="20261231194557 +0000" channel="cell-fm">
+    <title lang="hu">Majka – Mindenki táncol</title>
+    <sub-title lang="hu">Majka</sub-title>
   </programme>
 </tv>
