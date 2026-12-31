@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/cd1eae653653613e7222d6c4-1798561664.jpg" />
+    <icon src="https://sendfm.com/hoes/4b47e202ac5504658d71901c83c2c7ce.jpg" />
   </channel>
-  <programme start="20261231155904 +0000" stop="20261231160130 +0000" channel="cell-fm">
-    <title lang="hu">MIRA – Ring, Ring</title>
-    <sub-title lang="hu">MIRA</sub-title>
-  </programme>
   <programme start="20261231160130 +0000" stop="20261231160359 +0000" channel="cell-fm">
     <title lang="hu">BSW – Jégszívű lány</title>
     <sub-title lang="hu">BSW</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Marics Peti – Csak Téged</title>
     <sub-title lang="hu">Marics Peti</sub-title>
   </programme>
-  <programme start="20261231161139 +0000" stop="20261231161454 +0000" channel="cell-fm">
+  <programme start="20261231161139 +0000" stop="20261231161459 +0000" channel="cell-fm">
     <title lang="hu">Sabrina Carpenter – Espresso</title>
     <sub-title lang="hu">Sabrina Carpenter</sub-title>
   </programme>
-  <programme start="20261231161454 +0000" stop="20261231161755 +0000" channel="cell-fm">
+  <programme start="20261231161459 +0000" stop="20261231161750 +0000" channel="cell-fm">
     <title lang="hu">Timbaland – Apologize ft. OneRepublic</title>
     <sub-title lang="hu">Timbaland</sub-title>
+  </programme>
+  <programme start="20261231161750 +0000" stop="20261231162142 +0000" channel="cell-fm">
+    <title lang="hu">Gudics Máté x DR BRS – Ballag A Katona</title>
+    <sub-title lang="hu">Gudics Máté x DR BRS</sub-title>
   </programme>
 </tv>
