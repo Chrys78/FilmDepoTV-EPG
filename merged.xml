@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/0745fa9c2c2f1cbdfe3b1f6f-1798608819.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/639b14bc96699bf3012ba879-1798718832.jpg" />
   </channel>
-  <programme start="20261231194042 +0000" stop="20261231194601 +0000" channel="cell-fm">
-    <title lang="hu">Majka – Mindenki táncol</title>
-    <sub-title lang="hu">Majka</sub-title>
-  </programme>
   <programme start="20261231194601 +0000" stop="20261231194848 +0000" channel="cell-fm">
     <title lang="hu">Veréb Tamás – Védőháló</title>
     <sub-title lang="hu">Veréb Tamás</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Bebe Rexha – Bebe Rexha &amp; Faithless - New Religion</title>
     <sub-title lang="hu">Bebe Rexha</sub-title>
   </programme>
-  <programme start="20261231195526 +0000" stop="20261231200200 +0000" channel="cell-fm">
+  <programme start="20261231195526 +0000" stop="20261231200205 +0000" channel="cell-fm">
     <title lang="hu">Elton John – Tiny Dancer</title>
     <sub-title lang="hu">Elton John</sub-title>
   </programme>
-  <programme start="20261231200200 +0000" stop="20261231200424 +0000" channel="cell-fm">
+  <programme start="20261231200205 +0000" stop="20261231200423 +0000" channel="cell-fm">
     <title lang="hu">Tate McRae – Just Keep Watching</title>
     <sub-title lang="hu">Tate McRae</sub-title>
+  </programme>
+  <programme start="20261231200423 +0000" stop="20261231200824 +0000" channel="cell-fm">
+    <title lang="hu">Ricky Martin – María</title>
+    <sub-title lang="hu">Ricky Martin</sub-title>
   </programme>
 </tv>
