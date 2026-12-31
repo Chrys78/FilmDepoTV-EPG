@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/337a1192d8a46a2bad8aa56e-1798566629.jpg" />
+    <icon src="https://sendfm.com/hoes/2d628abfed2e74ad1d013f1e1efc12d9.jpg" />
   </channel>
-  <programme start="20261231195235 +0000" stop="20261231195526 +0000" channel="cell-fm">
-    <title lang="hu">Bebe Rexha – Bebe Rexha &amp; Faithless - New Religion</title>
-    <sub-title lang="hu">Bebe Rexha</sub-title>
-  </programme>
   <programme start="20261231195526 +0000" stop="20261231200205 +0000" channel="cell-fm">
     <title lang="hu">Elton John – Tiny Dancer</title>
     <sub-title lang="hu">Elton John</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Ricky Martin – María</title>
     <sub-title lang="hu">Ricky Martin</sub-title>
   </programme>
-  <programme start="20261231200832 +0000" stop="20261231201217 +0000" channel="cell-fm">
+  <programme start="20261231200832 +0000" stop="20261231201223 +0000" channel="cell-fm">
     <title lang="hu">Zséda – A szürke patás</title>
     <sub-title lang="hu">Zséda</sub-title>
   </programme>
-  <programme start="20261231201217 +0000" stop="20261231201519 +0000" channel="cell-fm">
+  <programme start="20261231201223 +0000" stop="20261231201517 +0000" channel="cell-fm">
     <title lang="hu">Emir Can İğrek – Kor</title>
     <sub-title lang="hu">Emir Can İğrek</sub-title>
+  </programme>
+  <programme start="20261231201517 +0000" stop="20261231201835 +0000" channel="cell-fm">
+    <title lang="hu">AD Studio – Álmaimban Amerika</title>
+    <sub-title lang="hu">AD Studio</sub-title>
   </programme>
 </tv>
