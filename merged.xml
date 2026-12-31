@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/881850ca7ea0010e241990d771346b8a.jpg" />
+    <icon src="https://sendfm.com/hoes/c1a00ceacfe0db22624c8c31ef1a1b31.jpg" />
   </channel>
-  <programme start="20261231174352 +0000" stop="20261231174619 +0000" channel="cell-fm">
-    <title lang="hu">Make The Girls Dance Records – HUGEL, French Montana, David Guetta, Aidan Martin - Shine</title>
-    <sub-title lang="hu">Make The Girls Dance Records</sub-title>
-  </programme>
   <programme start="20261231174619 +0000" stop="20261231174936 +0000" channel="cell-fm">
     <title lang="hu">RAYE – WHERE IS MY HUSBAND!</title>
     <sub-title lang="hu">RAYE</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Fiesta – Bonita</title>
     <sub-title lang="hu">Fiesta</sub-title>
   </programme>
-  <programme start="20261231175600 +0000" stop="20261231180102 +0000" channel="cell-fm">
+  <programme start="20261231175600 +0000" stop="20261231180107 +0000" channel="cell-fm">
     <title lang="hu">Neoton Família – Kétszázhúsz felett</title>
     <sub-title lang="hu">Neoton Família</sub-title>
   </programme>
-  <programme start="20261231180102 +0000" stop="20261231180559 +0000" channel="cell-fm">
+  <programme start="20261231180107 +0000" stop="20261231180600 +0000" channel="cell-fm">
     <title lang="hu">Eminem – Houdini</title>
     <sub-title lang="hu">Eminem</sub-title>
+  </programme>
+  <programme start="20261231180600 +0000" stop="20261231180852 +0000" channel="cell-fm">
+    <title lang="hu">Jazzy, Spriitzz – Can't Deny It</title>
+    <sub-title lang="hu">Jazzy, Spriitzz</sub-title>
   </programme>
 </tv>
