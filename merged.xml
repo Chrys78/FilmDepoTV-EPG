@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/e745cd81521241e55e32084dbe4a9f6b.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/36a4edec86afb80d990f1a0a-1798717186.jpg" />
   </channel>
-  <programme start="20261231134624 +0000" stop="20261231135115 +0000" channel="cell-fm">
-    <title lang="hu">Ismerős Arcok – Nélküled</title>
-    <sub-title lang="hu">Ismerős Arcok</sub-title>
-  </programme>
   <programme start="20261231135115 +0000" stop="20261231135347 +0000" channel="cell-fm">
     <title lang="hu">Ewing x Akan – Moretti</title>
     <sub-title lang="hu">Ewing x Akan</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">KAMRAD – Be Mine</title>
     <sub-title lang="hu">KAMRAD</sub-title>
   </programme>
-  <programme start="20261231135958 +0000" stop="20261231140347 +0000" channel="cell-fm">
+  <programme start="20261231135958 +0000" stop="20261231140352 +0000" channel="cell-fm">
     <title lang="hu">Doja Cat – Say So</title>
     <sub-title lang="hu">Doja Cat</sub-title>
   </programme>
-  <programme start="20261231140347 +0000" stop="20261231140819 +0000" channel="cell-fm">
+  <programme start="20261231140352 +0000" stop="20261231140819 +0000" channel="cell-fm">
     <title lang="hu">Charlie – Jég dupla whiskyvel</title>
     <sub-title lang="hu">Charlie</sub-title>
+  </programme>
+  <programme start="20261231140819 +0000" stop="20261231141151 +0000" channel="cell-fm">
+    <title lang="hu">Justin Bieber – Ghost</title>
+    <sub-title lang="hu">Justin Bieber</sub-title>
   </programme>
 </tv>
