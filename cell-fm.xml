@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/d855bc95fe6713979100041a-1798709740.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/8d829229c6a6d32675230c2a-1798631348.jpg" />
   </channel>
-  <programme start="20261231191010 +0000" stop="20261231191221 +0000" channel="cell-fm">
-    <title lang="hu">Bruno x Spacc – Aha-aha</title>
-    <sub-title lang="hu">Bruno x Spacc</sub-title>
-  </programme>
   <programme start="20261231191221 +0000" stop="20261231191442 +0000" channel="cell-fm">
     <title lang="hu">Eden Golan – Taxi</title>
     <sub-title lang="hu">Eden Golan</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">ÁKOS – KERESEM AZ UTAM</title>
     <sub-title lang="hu">ÁKOS</sub-title>
   </programme>
-  <programme start="20261231192256 +0000" stop="20261231192605 +0000" channel="cell-fm">
+  <programme start="20261231192256 +0000" stop="20261231192610 +0000" channel="cell-fm">
     <title lang="hu">ValMar feat. Szikora Robi – Úristen</title>
     <sub-title lang="hu">ValMar feat. Szikora Robi</sub-title>
   </programme>
-  <programme start="20261231192605 +0000" stop="20261231192900 +0000" channel="cell-fm">
+  <programme start="20261231192610 +0000" stop="20261231192858 +0000" channel="cell-fm">
     <title lang="hu">David Guetta – I'm Good</title>
     <sub-title lang="hu">David Guetta</sub-title>
+  </programme>
+  <programme start="20261231192858 +0000" stop="20261231193243 +0000" channel="cell-fm">
+    <title lang="hu">Khaled – C'est La Vie</title>
+    <sub-title lang="hu">Khaled</sub-title>
   </programme>
 </tv>
