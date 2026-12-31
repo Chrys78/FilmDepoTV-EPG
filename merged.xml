@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/a43ebc2e096d28ac8b1df0e6e2ac94b9.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/337a1192d8a46a2bad8aa56e-1798566629.jpg" />
   </channel>
-  <programme start="20261231194848 +0000" stop="20261231195235 +0000" channel="cell-fm">
-    <title lang="hu">Olivia Rodrigo – Drop dead</title>
-    <sub-title lang="hu">Olivia Rodrigo</sub-title>
-  </programme>
   <programme start="20261231195235 +0000" stop="20261231195526 +0000" channel="cell-fm">
     <title lang="hu">Bebe Rexha – Bebe Rexha &amp; Faithless - New Religion</title>
     <sub-title lang="hu">Bebe Rexha</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Tate McRae – Just Keep Watching</title>
     <sub-title lang="hu">Tate McRae</sub-title>
   </programme>
-  <programme start="20261231200428 +0000" stop="20261231200827 +0000" channel="cell-fm">
+  <programme start="20261231200428 +0000" stop="20261231200832 +0000" channel="cell-fm">
     <title lang="hu">Ricky Martin – María</title>
     <sub-title lang="hu">Ricky Martin</sub-title>
   </programme>
-  <programme start="20261231200827 +0000" stop="20261231201220 +0000" channel="cell-fm">
+  <programme start="20261231200832 +0000" stop="20261231201217 +0000" channel="cell-fm">
     <title lang="hu">Zséda – A szürke patás</title>
     <sub-title lang="hu">Zséda</sub-title>
+  </programme>
+  <programme start="20261231201217 +0000" stop="20261231201519 +0000" channel="cell-fm">
+    <title lang="hu">Emir Can İğrek – Kor</title>
+    <sub-title lang="hu">Emir Can İğrek</sub-title>
   </programme>
 </tv>
