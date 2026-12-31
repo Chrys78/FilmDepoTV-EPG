@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/f08e52ac2601ecd928599ce591c308d5.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/075c7d1792602de24637794b-1798625164.jpg" />
   </channel>
-  <programme start="20261231150401 +0000" stop="20261231150735 +0000" channel="cell-fm">
-    <title lang="hu">Modern Talking – Brother Louie</title>
-    <sub-title lang="hu">Modern Talking</sub-title>
-  </programme>
   <programme start="20261231150735 +0000" stop="20261231151010 +0000" channel="cell-fm">
     <title lang="hu">HUGEL, SOLTO – Jamaican (Bam Bam)</title>
     <sub-title lang="hu">HUGEL, SOLTO</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">4s street – Mesélek a bornak</title>
     <sub-title lang="hu">4s street</sub-title>
   </programme>
-  <programme start="20261231151642 +0000" stop="20261231152141 +0000" channel="cell-fm">
+  <programme start="20261231151642 +0000" stop="20261231152146 +0000" channel="cell-fm">
     <title lang="hu">Sub Bass Monster – Négy ütem</title>
     <sub-title lang="hu">Sub Bass Monster</sub-title>
   </programme>
-  <programme start="20261231152141 +0000" stop="20261231152450 +0000" channel="cell-fm">
+  <programme start="20261231152146 +0000" stop="20261231152451 +0000" channel="cell-fm">
     <title lang="hu">Pooh Shiesty – Got Dat</title>
     <sub-title lang="hu">Pooh Shiesty</sub-title>
+  </programme>
+  <programme start="20261231152451 +0000" stop="20261231152832 +0000" channel="cell-fm">
+    <title lang="hu">Depeche Mode – Personal Jesus</title>
+    <sub-title lang="hu">Depeche Mode</sub-title>
   </programme>
 </tv>
