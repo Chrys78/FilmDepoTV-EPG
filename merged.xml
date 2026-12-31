@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/dbd3c403afee280557cc6137dbc683e4.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/654ae5d719e39041e033b8d8-1798625336.jpg" />
   </channel>
-  <programme start="20261231162144 +0000" stop="20261231162412 +0000" channel="cell-fm">
-    <title lang="hu">ATB x Topic x A7S – Your Love (9PM)</title>
-    <sub-title lang="hu">ATB x Topic x A7S</sub-title>
-  </programme>
   <programme start="20261231162412 +0000" stop="20261231162728 +0000" channel="cell-fm">
     <title lang="hu">BETON.HOFI x HUNDRED SINS – HELLO HELLO</title>
     <sub-title lang="hu">BETON.HOFI x HUNDRED SINS</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">KATSEYE – ANIMAL</title>
     <sub-title lang="hu">KATSEYE</sub-title>
   </programme>
-  <programme start="20261231163336 +0000" stop="20261231163604 +0000" channel="cell-fm">
+  <programme start="20261231163336 +0000" stop="20261231163609 +0000" channel="cell-fm">
     <title lang="hu">Mollywood – Deák Ferenc</title>
     <sub-title lang="hu">Mollywood</sub-title>
   </programme>
-  <programme start="20261231163604 +0000" stop="20261231163833 +0000" channel="cell-fm">
+  <programme start="20261231163609 +0000" stop="20261231163831 +0000" channel="cell-fm">
     <title lang="hu">Nagy Bogi x DESH – Jól leszek újra</title>
     <sub-title lang="hu">Nagy Bogi x DESH</sub-title>
+  </programme>
+  <programme start="20261231163831 +0000" stop="20261231164253 +0000" channel="cell-fm">
+    <title lang="hu">OneRepublic – Counting Stars</title>
+    <sub-title lang="hu">OneRepublic</sub-title>
   </programme>
 </tv>
