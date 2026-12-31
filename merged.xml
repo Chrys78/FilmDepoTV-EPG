@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/fb758dc6f2928b10dadceb99-1798613302.jpg" />
+    <icon src="https://sendfm.com/hoes/e2186e119987bcb2b2081f065ab5a573.jpg" />
   </channel>
-  <programme start="20261231125033 +0000" stop="20261231125324 +0000" channel="cell-fm">
-    <title lang="hu">Bebe Rexha &amp; Faithless - New Religion</title>
-    <sub-title lang="hu">Bebe Rexha</sub-title>
-  </programme>
   <programme start="20261231125324 +0000" stop="20261231125716 +0000" channel="cell-fm">
     <title lang="hu">Szerelemről szó sem volt</title>
     <sub-title lang="hu">ZANZIBAR</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Brother Louie</title>
     <sub-title lang="hu">Modern Talking</sub-title>
   </programme>
-  <programme start="20261231130444 +0000" stop="20261231130846 +0000" channel="cell-fm">
+  <programme start="20261231130444 +0000" stop="20261231130850 +0000" channel="cell-fm">
     <title lang="hu">You Won't Forget Me</title>
     <sub-title lang="hu">La Bouche</sub-title>
   </programme>
-  <programme start="20261231130846 +0000" stop="20261231131153 +0000" channel="cell-fm">
+  <programme start="20261231130850 +0000" stop="20261231131146 +0000" channel="cell-fm">
     <title lang="hu">Cutting Shapes</title>
     <sub-title lang="hu">Don Diablo</sub-title>
+  </programme>
+  <programme start="20261231131146 +0000" stop="20261231131442 +0000" channel="cell-fm">
+    <title lang="hu">Bárcsak lennék</title>
+    <sub-title lang="hu">Honeybeast x DÁNIELFY</sub-title>
   </programme>
 </tv>
