@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/59cd8c82832ab66df9efde7a-1798718614.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/29bb86b34acbd41acc1ce3e1-1798708454.jpg" />
   </channel>
-  <programme start="20261231200428 +0000" stop="20261231200832 +0000" channel="cell-fm">
-    <title lang="hu">Ricky Martin – María</title>
-    <sub-title lang="hu">Ricky Martin</sub-title>
-  </programme>
   <programme start="20261231200832 +0000" stop="20261231201223 +0000" channel="cell-fm">
     <title lang="hu">Zséda – A szürke patás</title>
     <sub-title lang="hu">Zséda</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">AD Studio – Álmaimban Amerika</title>
     <sub-title lang="hu">AD Studio</sub-title>
   </programme>
-  <programme start="20261231201841 +0000" stop="20261231202136 +0000" channel="cell-fm">
+  <programme start="20261231201841 +0000" stop="20261231202141 +0000" channel="cell-fm">
     <title lang="hu">Plastikhead feat. Gáspár Laci – A szeretet él</title>
     <sub-title lang="hu">Plastikhead feat. Gáspár Laci</sub-title>
   </programme>
-  <programme start="20261231202136 +0000" stop="20261231202502 +0000" channel="cell-fm">
+  <programme start="20261231202141 +0000" stop="20261231202501 +0000" channel="cell-fm">
     <title lang="hu">Carrapicho – Chiki Chiki Ta</title>
     <sub-title lang="hu">Carrapicho</sub-title>
+  </programme>
+  <programme start="20261231202501 +0000" stop="20261231202906 +0000" channel="cell-fm">
+    <title lang="hu">José Feliciano – Por Qué Te Tengo Que Olvidar?</title>
+    <sub-title lang="hu">José Feliciano</sub-title>
   </programme>
 </tv>
