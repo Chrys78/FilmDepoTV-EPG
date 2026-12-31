@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/680b92a2d4abf7d08c7918c58e8f4758.jpg" />
+    <icon src="https://sendfm.com/hoes/3c4243d983031376315f3d54cce0d034.jpg" />
   </channel>
-  <programme start="20261231152146 +0000" stop="20261231152456 +0000" channel="cell-fm">
-    <title lang="hu">Pooh Shiesty – Got Dat</title>
-    <sub-title lang="hu">Pooh Shiesty</sub-title>
-  </programme>
   <programme start="20261231152456 +0000" stop="20261231152834 +0000" channel="cell-fm">
     <title lang="hu">Depeche Mode – Personal Jesus</title>
     <sub-title lang="hu">Depeche Mode</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">Azahriah – Introvertált dal</title>
     <sub-title lang="hu">Azahriah</sub-title>
   </programme>
-  <programme start="20261231153506 +0000" stop="20261231153801 +0000" channel="cell-fm">
+  <programme start="20261231153506 +0000" stop="20261231153806 +0000" channel="cell-fm">
     <title lang="hu">Honeybeast x DÁNIELFY – Bárcsak lennék</title>
     <sub-title lang="hu">Honeybeast x DÁNIELFY</sub-title>
   </programme>
-  <programme start="20261231153801 +0000" stop="20261231154110 +0000" channel="cell-fm">
+  <programme start="20261231153806 +0000" stop="20261231154107 +0000" channel="cell-fm">
     <title lang="hu">Soulwave – Senki Se Hullajt Könnyet</title>
     <sub-title lang="hu">Soulwave</sub-title>
+  </programme>
+  <programme start="20261231154107 +0000" stop="20261231154346 +0000" channel="cell-fm">
+    <title lang="hu">imago mundi – összevissza</title>
+    <sub-title lang="hu">imago mundi</sub-title>
   </programme>
 </tv>
