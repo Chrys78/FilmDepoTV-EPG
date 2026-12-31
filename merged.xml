@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/97d8f8854d010a1a332d68e9-1798552353.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/d25f0b772446ff1ba086338c-1798538221.jpg" />
   </channel>
-  <programme start="20261231141829 +0000" stop="20261231142203 +0000" channel="cell-fm">
-    <title lang="hu">SAM SMITH – Diamonds</title>
-    <sub-title lang="hu">SAM SMITH</sub-title>
-  </programme>
   <programme start="20261231142203 +0000" stop="20261231142427 +0000" channel="cell-fm">
     <title lang="hu">Zerb, Ty Dolla $ign, Wiz Khalifa – Location</title>
     <sub-title lang="hu">Zerb, Ty Dolla $ign, Wiz Khalifa</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Byealex – Bangkok</title>
     <sub-title lang="hu">Byealex</sub-title>
   </programme>
-  <programme start="20261231143136 +0000" stop="20261231143416 +0000" channel="cell-fm">
+  <programme start="20261231143136 +0000" stop="20261231143421 +0000" channel="cell-fm">
     <title lang="hu">Dzsúdló – STRESSZ</title>
     <sub-title lang="hu">Dzsúdló</sub-title>
   </programme>
-  <programme start="20261231143416 +0000" stop="20261231143753 +0000" channel="cell-fm">
+  <programme start="20261231143421 +0000" stop="20261231143747 +0000" channel="cell-fm">
     <title lang="hu">Justice – Flower In A Hurricane</title>
     <sub-title lang="hu">Justice</sub-title>
+  </programme>
+  <programme start="20261231143747 +0000" stop="20261231144002 +0000" channel="cell-fm">
+    <title lang="hu">Loi – Get Lucky</title>
+    <sub-title lang="hu">Loi</sub-title>
   </programme>
 </tv>
