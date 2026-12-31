@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/26392fa93bcf3f4189f36ee5548a74f2.jpg" />
+    <icon src="https://sendfm.com/hoes/fafc85f8b88c94d944095b3558624b14.jpg" />
   </channel>
-  <programme start="20261231163836 +0000" stop="20261231164257 +0000" channel="cell-fm">
-    <title lang="hu">OneRepublic – Counting Stars</title>
-    <sub-title lang="hu">OneRepublic</sub-title>
-  </programme>
   <programme start="20261231164257 +0000" stop="20261231164629 +0000" channel="cell-fm">
     <title lang="hu">Soho Party – Szállj!</title>
     <sub-title lang="hu">Soho Party</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">Ashe – Stop The Wedding!</title>
     <sub-title lang="hu">Ashe</sub-title>
   </programme>
-  <programme start="20261231165302 +0000" stop="20261231165537 +0000" channel="cell-fm">
+  <programme start="20261231165302 +0000" stop="20261231165541 +0000" channel="cell-fm">
     <title lang="hu">Gombkötő Sára – Ne Hívj Haza</title>
     <sub-title lang="hu">Gombkötő Sára</sub-title>
   </programme>
-  <programme start="20261231165537 +0000" stop="20261231165853 +0000" channel="cell-fm">
+  <programme start="20261231165541 +0000" stop="20261231165851 +0000" channel="cell-fm">
     <title lang="hu">TNT – Ugye, itt alszol?</title>
     <sub-title lang="hu">TNT</sub-title>
+  </programme>
+  <programme start="20261231165851 +0000" stop="20261231170136 +0000" channel="cell-fm">
+    <title lang="hu">Csinszka – Gyere Kicsi</title>
+    <sub-title lang="hu">Csinszka</sub-title>
   </programme>
 </tv>
