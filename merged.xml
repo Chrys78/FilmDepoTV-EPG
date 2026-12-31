@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/e669a0a3a869120adccea65d-1798535178.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/d7ce47deb69b52275d700f67-1798534878.jpg" />
   </channel>
-  <programme start="20261231172215 +0000" stop="20261231172538 +0000" channel="cell-fm">
-    <title lang="hu">AWS – Viszlát nyár</title>
-    <sub-title lang="hu">AWS</sub-title>
-  </programme>
   <programme start="20261231172538 +0000" stop="20261231172914 +0000" channel="cell-fm">
     <title lang="hu">ADÉLA – Ain't In LA</title>
     <sub-title lang="hu">ADÉLA</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Holdviola – Bánat utca</title>
     <sub-title lang="hu">Holdviola</sub-title>
   </programme>
-  <programme start="20261231173711 +0000" stop="20261231174054 +0000" channel="cell-fm">
+  <programme start="20261231173711 +0000" stop="20261231174059 +0000" channel="cell-fm">
     <title lang="hu">S Club – Don't Stop Movin</title>
     <sub-title lang="hu">S Club</sub-title>
   </programme>
-  <programme start="20261231174054 +0000" stop="20261231174350 +0000" channel="cell-fm">
+  <programme start="20261231174059 +0000" stop="20261231174347 +0000" channel="cell-fm">
     <title lang="hu">Hurts – Wonderful Life '25</title>
     <sub-title lang="hu">Hurts</sub-title>
+  </programme>
+  <programme start="20261231174347 +0000" stop="20261231174613 +0000" channel="cell-fm">
+    <title lang="hu">Make The Girls Dance Records – HUGEL, French Montana, David Guetta, Aidan Martin - Shine</title>
+    <sub-title lang="hu">Make The Girls Dance Records</sub-title>
   </programme>
 </tv>
