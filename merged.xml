@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/08b019834301929d4e1ae170cf2306c7.jpg" />
+    <icon src="https://sendfm.com/hoes/dd6f9ad911e230ea751a5c400888f70d.jpg" />
   </channel>
-  <programme start="20261231173711 +0000" stop="20261231174059 +0000" channel="cell-fm">
-    <title lang="hu">S Club – Don't Stop Movin</title>
-    <sub-title lang="hu">S Club</sub-title>
-  </programme>
   <programme start="20261231174059 +0000" stop="20261231174352 +0000" channel="cell-fm">
     <title lang="hu">Hurts – Wonderful Life '25</title>
     <sub-title lang="hu">Hurts</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">RAYE – WHERE IS MY HUSBAND!</title>
     <sub-title lang="hu">RAYE</sub-title>
   </programme>
-  <programme start="20261231174936 +0000" stop="20261231175223 +0000" channel="cell-fm">
+  <programme start="20261231174936 +0000" stop="20261231175228 +0000" channel="cell-fm">
     <title lang="hu">Tarány Tamás – Most így a jó</title>
     <sub-title lang="hu">Tarány Tamás</sub-title>
   </programme>
-  <programme start="20261231175223 +0000" stop="20261231175557 +0000" channel="cell-fm">
+  <programme start="20261231175228 +0000" stop="20261231175555 +0000" channel="cell-fm">
     <title lang="hu">Fiesta – Bonita</title>
     <sub-title lang="hu">Fiesta</sub-title>
+  </programme>
+  <programme start="20261231175555 +0000" stop="20261231180104 +0000" channel="cell-fm">
+    <title lang="hu">Neoton Família – Kétszázhúsz felett</title>
+    <sub-title lang="hu">Neoton Família</sub-title>
   </programme>
 </tv>
