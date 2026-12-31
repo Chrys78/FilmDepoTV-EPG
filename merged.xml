@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/dcffd27d0dbc8e07d0f06452-1798543572.jpg" />
+    <icon src="https://sendfm.com/hoes/b69573ab726d48db15064546d1f85307.jpg" />
   </channel>
-  <programme start="20261231160359 +0000" stop="20261231160831 +0000" channel="cell-fm">
-    <title lang="hu">Charlie – Jég dupla whiskyvel</title>
-    <sub-title lang="hu">Charlie</sub-title>
-  </programme>
   <programme start="20261231160831 +0000" stop="20261231161139 +0000" channel="cell-fm">
     <title lang="hu">Marics Peti – Csak Téged</title>
     <sub-title lang="hu">Marics Peti</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Timbaland – Apologize ft. OneRepublic</title>
     <sub-title lang="hu">Timbaland</sub-title>
   </programme>
-  <programme start="20261231161755 +0000" stop="20261231162140 +0000" channel="cell-fm">
+  <programme start="20261231161755 +0000" stop="20261231162144 +0000" channel="cell-fm">
     <title lang="hu">Gudics Máté x DR BRS – Ballag A Katona</title>
     <sub-title lang="hu">Gudics Máté x DR BRS</sub-title>
   </programme>
-  <programme start="20261231162140 +0000" stop="20261231162409 +0000" channel="cell-fm">
+  <programme start="20261231162144 +0000" stop="20261231162407 +0000" channel="cell-fm">
     <title lang="hu">ATB x Topic x A7S – Your Love (9PM)</title>
     <sub-title lang="hu">ATB x Topic x A7S</sub-title>
+  </programme>
+  <programme start="20261231162407 +0000" stop="20261231162720 +0000" channel="cell-fm">
+    <title lang="hu">BETON.HOFI x HUNDRED SINS – HELLO HELLO</title>
+    <sub-title lang="hu">BETON.HOFI x HUNDRED SINS</sub-title>
   </programme>
 </tv>
