@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/luister/cell-fm" />
+    <icon src="https://sendfm.com/hoes/f2048929ff1db5084ded1d31d0e82777.jpg" />
   </channel>
-  <programme start="20261231181224 +0000" stop="20261231181619 +0000" channel="cell-fm">
-    <title lang="hu">MILEY – Bass Persuades</title>
-    <sub-title lang="hu">MILEY</sub-title>
-  </programme>
   <programme start="20261231181619 +0000" stop="20261231181922 +0000" channel="cell-fm">
     <title lang="hu">L.L. Junior x Brenka x LazLock – Mintha mellettem járnál</title>
     <sub-title lang="hu">L.L. Junior x Brenka x LazLock</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">BSW ft. Kristof Rebeka – Boldogtalanság</title>
     <sub-title lang="hu">BSW ft. Kristof Rebeka</sub-title>
   </programme>
-  <programme start="20261231182552 +0000" stop="20261231182909 +0000" channel="cell-fm">
+  <programme start="20261231182552 +0000" stop="20261231182913 +0000" channel="cell-fm">
     <title lang="hu">Josh és Betti ft. Dj.Szatmári – Te csak játszol velem</title>
     <sub-title lang="hu">Josh és Betti ft. Dj.Szatmári</sub-title>
   </programme>
-  <programme start="20261231182909 +0000" stop="20261231183251 +0000" channel="cell-fm">
+  <programme start="20261231182913 +0000" stop="20261231183245 +0000" channel="cell-fm">
     <title lang="hu">Delta – Ragyog a világ</title>
     <sub-title lang="hu">Delta</sub-title>
+  </programme>
+  <programme start="20261231183245 +0000" stop="20261231183709 +0000" channel="cell-fm">
+    <title lang="hu">Geszti feat. Péterfy Bori – Csak te meg én</title>
+    <sub-title lang="hu">Geszti feat. Péterfy Bori</sub-title>
   </programme>
 </tv>
