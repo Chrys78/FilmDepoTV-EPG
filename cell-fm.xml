@@ -4,10 +4,6 @@
     <display-name>Cell FM</display-name>
     <icon src="https://sendfm.com/luister/cell-fm" />
   </channel>
-  <programme start="20261231180858 +0000" stop="20261231181224 +0000" channel="cell-fm">
-    <title lang="hu">Bagossy Brothers Company – Olyan Ő</title>
-    <sub-title lang="hu">Bagossy Brothers Company</sub-title>
-  </programme>
   <programme start="20261231181224 +0000" stop="20261231181619 +0000" channel="cell-fm">
     <title lang="hu">MILEY – Bass Persuades</title>
     <sub-title lang="hu">MILEY</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">Parno Graszt – Már nem szédülök</title>
     <sub-title lang="hu">Parno Graszt</sub-title>
   </programme>
-  <programme start="20261231182243 +0000" stop="20261231182547 +0000" channel="cell-fm">
+  <programme start="20261231182243 +0000" stop="20261231182552 +0000" channel="cell-fm">
     <title lang="hu">BSW ft. Kristof Rebeka – Boldogtalanság</title>
     <sub-title lang="hu">BSW ft. Kristof Rebeka</sub-title>
   </programme>
-  <programme start="20261231182547 +0000" stop="20261231182914 +0000" channel="cell-fm">
+  <programme start="20261231182552 +0000" stop="20261231182909 +0000" channel="cell-fm">
     <title lang="hu">Josh és Betti ft. Dj.Szatmári – Te csak játszol velem</title>
     <sub-title lang="hu">Josh és Betti ft. Dj.Szatmári</sub-title>
+  </programme>
+  <programme start="20261231182909 +0000" stop="20261231183251 +0000" channel="cell-fm">
+    <title lang="hu">Delta – Ragyog a világ</title>
+    <sub-title lang="hu">Delta</sub-title>
   </programme>
 </tv>
