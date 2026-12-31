@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/dc1a81a61726836936027dd7c93ee6e9.jpg" />
+    <icon src="https://sendfm.com/hoes/104715e89ac5562ac9d8dcebf43ca01d.jpg" />
   </channel>
-  <programme start="20261231182552 +0000" stop="20261231182913 +0000" channel="cell-fm">
-    <title lang="hu">Josh és Betti ft. Dj.Szatmári – Te csak játszol velem</title>
-    <sub-title lang="hu">Josh és Betti ft. Dj.Szatmári</sub-title>
-  </programme>
   <programme start="20261231182913 +0000" stop="20261231183250 +0000" channel="cell-fm">
     <title lang="hu">Delta – Ragyog a világ</title>
     <sub-title lang="hu">Delta</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Dua Lipa – Training Season</title>
     <sub-title lang="hu">Dua Lipa</sub-title>
   </programme>
-  <programme start="20261231184101 +0000" stop="20261231184516 +0000" channel="cell-fm">
+  <programme start="20261231184101 +0000" stop="20261231184521 +0000" channel="cell-fm">
     <title lang="hu">Lola – Lola</title>
     <sub-title lang="hu">Lola</sub-title>
   </programme>
-  <programme start="20261231184516 +0000" stop="20261231185135 +0000" channel="cell-fm">
+  <programme start="20261231184521 +0000" stop="20261231185135 +0000" channel="cell-fm">
     <title lang="hu">Lord – Vándor</title>
     <sub-title lang="hu">Lord</sub-title>
+  </programme>
+  <programme start="20261231185135 +0000" stop="20261231185344 +0000" channel="cell-fm">
+    <title lang="hu">BRUNO – ÖRDÖG NÓRIKA</title>
+    <sub-title lang="hu">BRUNO</sub-title>
   </programme>
 </tv>
