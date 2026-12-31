@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/f4c5a72155c44a9bdbba108d0cf08c43.jpg" />
+    <icon src="https://sendfm.com/luister/cell-fm" />
   </channel>
-  <programme start="20261231132252 +0000" stop="20261231132632 +0000" channel="cell-fm">
-    <title lang="hu">Fiúk ölébe lányok</title>
-    <sub-title lang="hu">Tankcsapda</sub-title>
-  </programme>
   <programme start="20261231132632 +0000" stop="20261231133116 +0000" channel="cell-fm">
     <title lang="hu">67-es út</title>
     <sub-title lang="hu">Republic</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Snowman</title>
     <sub-title lang="hu">Sia</sub-title>
   </programme>
-  <programme start="20261231134021 +0000" stop="20261231134619 +0000" channel="cell-fm">
+  <programme start="20261231134021 +0000" stop="20261231134624 +0000" channel="cell-fm">
     <title lang="hu">Lelkünkből</title>
     <sub-title lang="hu">Edda</sub-title>
   </programme>
-  <programme start="20261231134619 +0000" stop="20261231135109 +0000" channel="cell-fm">
+  <programme start="20261231134624 +0000" stop="20261231135110 +0000" channel="cell-fm">
     <title lang="hu">Nélküled</title>
     <sub-title lang="hu">Ismerős Arcok</sub-title>
+  </programme>
+  <programme start="20261231135110 +0000" stop="20261231135341 +0000" channel="cell-fm">
+    <title lang="hu">Moretti</title>
+    <sub-title lang="hu">Ewing x Akan</sub-title>
   </programme>
 </tv>
