@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/ee19610ea0d94a21d7cd26da-1798721925.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/fb758dc6f2928b10dadceb99-1798613302.jpg" />
   </channel>
-  <programme start="20261231124656 +0000" stop="20261231125033 +0000" channel="cell-fm">
-    <title lang="hu">A hold dala</title>
-    <sub-title lang="hu">Lotfi Begi x Náksi feat. ÁMOKFUTÓK, DR BRS</sub-title>
-  </programme>
   <programme start="20261231125033 +0000" stop="20261231125324 +0000" channel="cell-fm">
     <title lang="hu">Bebe Rexha &amp; Faithless - New Religion</title>
     <sub-title lang="hu">Bebe Rexha</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">EVERYBODY</title>
     <sub-title lang="hu">DJ BoBo</sub-title>
   </programme>
-  <programme start="20261231130106 +0000" stop="20261231130439 +0000" channel="cell-fm">
+  <programme start="20261231130106 +0000" stop="20261231130444 +0000" channel="cell-fm">
     <title lang="hu">Brother Louie</title>
     <sub-title lang="hu">Modern Talking</sub-title>
   </programme>
-  <programme start="20261231130439 +0000" stop="20261231130845 +0000" channel="cell-fm">
+  <programme start="20261231130444 +0000" stop="20261231130846 +0000" channel="cell-fm">
     <title lang="hu">You Won't Forget Me</title>
     <sub-title lang="hu">La Bouche</sub-title>
+  </programme>
+  <programme start="20261231130846 +0000" stop="20261231131153 +0000" channel="cell-fm">
+    <title lang="hu">Cutting Shapes</title>
+    <sub-title lang="hu">Don Diablo</sub-title>
   </programme>
 </tv>
