@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/ba57bb859fd3cfb1518bf01f1a2e7395.jpg" />
+    <icon src="https://sendfm.com/hoes/9db00fa4a041af462bf93a846dd30cdb.jpg" />
   </channel>
-  <programme start="20261231143421 +0000" stop="20261231143753 +0000" channel="cell-fm">
-    <title lang="hu">Justice – Flower In A Hurricane</title>
-    <sub-title lang="hu">Justice</sub-title>
-  </programme>
   <programme start="20261231143753 +0000" stop="20261231144006 +0000" channel="cell-fm">
     <title lang="hu">Loi – Get Lucky</title>
     <sub-title lang="hu">Loi</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">Emergency House – Dübörög a ház</title>
     <sub-title lang="hu">Emergency House</sub-title>
   </programme>
-  <programme start="20261231144642 +0000" stop="20261231145015 +0000" channel="cell-fm">
+  <programme start="20261231144642 +0000" stop="20261231145020 +0000" channel="cell-fm">
     <title lang="hu">FLM – Ráncok a szemem alatt</title>
     <sub-title lang="hu">FLM</sub-title>
   </programme>
-  <programme start="20261231145015 +0000" stop="20261231145254 +0000" channel="cell-fm">
+  <programme start="20261231145020 +0000" stop="20261231145249 +0000" channel="cell-fm">
     <title lang="hu">BAYZI x Lendy – ÉJFÉL</title>
     <sub-title lang="hu">BAYZI x Lendy</sub-title>
+  </programme>
+  <programme start="20261231145249 +0000" stop="20261231145600 +0000" channel="cell-fm">
+    <title lang="hu">Manuel – Celica</title>
+    <sub-title lang="hu">Manuel</sub-title>
   </programme>
 </tv>
