@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/b6efbf74ca7334a181464ee1-1798554014.jpg" />
+    <icon src="https://sendfm.com/hoes/ccfc67828b3d28d601b99bdf94e9304a.jpg" />
   </channel>
-  <programme start="20261231154112 +0000" stop="20261231154351 +0000" channel="cell-fm">
-    <title lang="hu">imago mundi – összevissza</title>
-    <sub-title lang="hu">imago mundi</sub-title>
-  </programme>
   <programme start="20261231154351 +0000" stop="20261231154726 +0000" channel="cell-fm">
     <title lang="hu">Tankcsapda – Fiúk ölébe lányok</title>
     <sub-title lang="hu">Tankcsapda</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">KKevin feat. VINI – Hot TopiCC</title>
     <sub-title lang="hu">KKevin feat. VINI</sub-title>
   </programme>
-  <programme start="20261231155503 +0000" stop="20261231155859 +0000" channel="cell-fm">
+  <programme start="20261231155503 +0000" stop="20261231155904 +0000" channel="cell-fm">
     <title lang="hu">Bagossy Brothers Company – Visszajövök</title>
     <sub-title lang="hu">Bagossy Brothers Company</sub-title>
   </programme>
-  <programme start="20261231155859 +0000" stop="20261231160125 +0000" channel="cell-fm">
+  <programme start="20261231155904 +0000" stop="20261231160125 +0000" channel="cell-fm">
     <title lang="hu">MIRA – Ring, Ring</title>
     <sub-title lang="hu">MIRA</sub-title>
+  </programme>
+  <programme start="20261231160125 +0000" stop="20261231160359 +0000" channel="cell-fm">
+    <title lang="hu">BSW – Jégszívű lány</title>
+    <sub-title lang="hu">BSW</sub-title>
   </programme>
 </tv>
