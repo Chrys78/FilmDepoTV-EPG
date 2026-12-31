@@ -2,30 +2,30 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/de13bb5f9e802b941353fb027bd5ea00.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/59cd8c82832ab66df9efde7a-1798718614.jpg" />
   </channel>
-  <programme start="20261231111521 +0000" stop="20261231111854 +0000" channel="cell-fm">
-    <title lang="hu">Introvertált dal</title>
-    <sub-title lang="hu">Azahriah</sub-title>
+  <programme start="20261231115246 +0000" stop="20261231115627 +0000" channel="cell-fm">
+    <title lang="hu">Personal Jesus</title>
+    <sub-title lang="hu">Depeche Mode</sub-title>
   </programme>
-  <programme start="20261231111854 +0000" stop="20261231112241 +0000" channel="cell-fm">
-    <title lang="hu">Holnapután</title>
-    <sub-title lang="hu">Eldorado</sub-title>
+  <programme start="20261231115627 +0000" stop="20261231120014 +0000" channel="cell-fm">
+    <title lang="hu">Diamonds</title>
+    <sub-title lang="hu">SAM SMITH</sub-title>
   </programme>
-  <programme start="20261231112241 +0000" stop="20261231112452 +0000" channel="cell-fm">
-    <title lang="hu">Aha-aha</title>
-    <sub-title lang="hu">Bruno x Spacc</sub-title>
+  <programme start="20261231120014 +0000" stop="20261231120334 +0000" channel="cell-fm">
+    <title lang="hu">Espresso</title>
+    <sub-title lang="hu">Sabrina Carpenter</sub-title>
   </programme>
-  <programme start="20261231112452 +0000" stop="20261231112737 +0000" channel="cell-fm">
-    <title lang="hu">Nem Láttam Eleget</title>
-    <sub-title lang="hu">Follow The Flow</sub-title>
+  <programme start="20261231120334 +0000" stop="20261231120826 +0000" channel="cell-fm">
+    <title lang="hu">Jég dupla whiskyvel</title>
+    <sub-title lang="hu">Charlie</sub-title>
   </programme>
-  <programme start="20261231112737 +0000" stop="20261231113151 +0000" channel="cell-fm">
-    <title lang="hu">Nincs Bírás</title>
-    <sub-title lang="hu">Gabi</sub-title>
+  <programme start="20261231120826 +0000" stop="20261231121108 +0000" channel="cell-fm">
+    <title lang="hu">Gyorsvonat</title>
+    <sub-title lang="hu">Nagy Bogi</sub-title>
   </programme>
-  <programme start="20261231113151 +0000" stop="20261231113521 +0000" channel="cell-fm">
-    <title lang="hu">Mesélek a bornak</title>
-    <sub-title lang="hu">4s street</sub-title>
+  <programme start="20261231121108 +0000" stop="20261231121437 +0000" channel="cell-fm">
+    <title lang="hu">Chiki Chiki Ta</title>
+    <sub-title lang="hu">Carrapicho</sub-title>
   </programme>
 </tv>
