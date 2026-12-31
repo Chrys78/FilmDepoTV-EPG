@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/dc1a81a61726836936027dd7c93ee6e9.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/344805cdc89fc34ad8016e88-1798540228.jpg" />
   </channel>
-  <programme start="20261231131151 +0000" stop="20261231131447 +0000" channel="cell-fm">
-    <title lang="hu">Bárcsak lennék</title>
-    <sub-title lang="hu">Honeybeast x DÁNIELFY</sub-title>
-  </programme>
   <programme start="20261231131447 +0000" stop="20261231131905 +0000" channel="cell-fm">
     <title lang="hu">Sebességmámor</title>
     <sub-title lang="hu">Sub Bass Monster</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">Fiúk ölébe lányok</title>
     <sub-title lang="hu">Tankcsapda</sub-title>
   </programme>
-  <programme start="20261231132632 +0000" stop="20261231133111 +0000" channel="cell-fm">
+  <programme start="20261231132632 +0000" stop="20261231133116 +0000" channel="cell-fm">
     <title lang="hu">67-es út</title>
     <sub-title lang="hu">Republic</sub-title>
   </programme>
-  <programme start="20261231133111 +0000" stop="20261231133738 +0000" channel="cell-fm">
+  <programme start="20261231133116 +0000" stop="20261231133730 +0000" channel="cell-fm">
     <title lang="hu">Vándor</title>
     <sub-title lang="hu">Lord</sub-title>
+  </programme>
+  <programme start="20261231133730 +0000" stop="20261231134017 +0000" channel="cell-fm">
+    <title lang="hu">Snowman</title>
+    <sub-title lang="hu">Sia</sub-title>
   </programme>
 </tv>
