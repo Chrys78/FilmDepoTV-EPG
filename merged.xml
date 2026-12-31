@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/89d9a2b0862e8139eb69fee0-1798554145.jpg" />
+    <icon src="https://sendfm.com/hoes/abdb8ba10498bdc8f2f2e3bf7232a85e.jpg" />
   </channel>
-  <programme start="20261231170835 +0000" stop="20261231171127 +0000" channel="cell-fm">
-    <title lang="hu">Czeglady – Tiszta</title>
-    <sub-title lang="hu">Czeglady</sub-title>
-  </programme>
   <programme start="20261231171127 +0000" stop="20261231171459 +0000" channel="cell-fm">
     <title lang="hu">Justin Bieber – Ghost</title>
     <sub-title lang="hu">Justin Bieber</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Sub Bass Monster – Sebességmámor</title>
     <sub-title lang="hu">Sub Bass Monster</sub-title>
   </programme>
-  <programme start="20261231172215 +0000" stop="20261231172533 +0000" channel="cell-fm">
+  <programme start="20261231172215 +0000" stop="20261231172538 +0000" channel="cell-fm">
     <title lang="hu">AWS – Viszlát nyár</title>
     <sub-title lang="hu">AWS</sub-title>
   </programme>
-  <programme start="20261231172533 +0000" stop="20261231172909 +0000" channel="cell-fm">
+  <programme start="20261231172538 +0000" stop="20261231172909 +0000" channel="cell-fm">
     <title lang="hu">ADÉLA – Ain't In LA</title>
     <sub-title lang="hu">ADÉLA</sub-title>
+  </programme>
+  <programme start="20261231172909 +0000" stop="20261231173300 +0000" channel="cell-fm">
+    <title lang="hu">ZANZIBAR – Szerelemről szó sem volt</title>
+    <sub-title lang="hu">ZANZIBAR</sub-title>
   </programme>
 </tv>
