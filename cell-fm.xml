@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/luister/cell-fm" />
+    <icon src="https://sendfm.com/hoes/f08e52ac2601ecd928599ce591c308d5.jpg" />
   </channel>
-  <programme start="20261231150036 +0000" stop="20261231150401 +0000" channel="cell-fm">
-    <title lang="hu">Selena Gomez – Wolves</title>
-    <sub-title lang="hu">Selena Gomez</sub-title>
-  </programme>
   <programme start="20261231150401 +0000" stop="20261231150735 +0000" channel="cell-fm">
     <title lang="hu">Modern Talking – Brother Louie</title>
     <sub-title lang="hu">Modern Talking</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">Ava Max – Maybe You're The Problem</title>
     <sub-title lang="hu">Ava Max</sub-title>
   </programme>
-  <programme start="20261231151317 +0000" stop="20261231151637 +0000" channel="cell-fm">
+  <programme start="20261231151317 +0000" stop="20261231151642 +0000" channel="cell-fm">
     <title lang="hu">4s street – Mesélek a bornak</title>
     <sub-title lang="hu">4s street</sub-title>
   </programme>
-  <programme start="20261231151637 +0000" stop="20261231152138 +0000" channel="cell-fm">
+  <programme start="20261231151642 +0000" stop="20261231152141 +0000" channel="cell-fm">
     <title lang="hu">Sub Bass Monster – Négy ütem</title>
     <sub-title lang="hu">Sub Bass Monster</sub-title>
+  </programme>
+  <programme start="20261231152141 +0000" stop="20261231152450 +0000" channel="cell-fm">
+    <title lang="hu">Pooh Shiesty – Got Dat</title>
+    <sub-title lang="hu">Pooh Shiesty</sub-title>
   </programme>
 </tv>
