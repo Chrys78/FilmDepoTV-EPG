@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/4bb05a04522b48213a5c0d11b4842745.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/89d9a2b0862e8139eb69fee0-1798554145.jpg" />
   </channel>
-  <programme start="20261231170505 +0000" stop="20261231170835 +0000" channel="cell-fm">
-    <title lang="hu">Bruno Mars – I Just Might</title>
-    <sub-title lang="hu">Bruno Mars</sub-title>
-  </programme>
   <programme start="20261231170835 +0000" stop="20261231171127 +0000" channel="cell-fm">
     <title lang="hu">Czeglady – Tiszta</title>
     <sub-title lang="hu">Czeglady</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">Don Diablo – Cutting Shapes</title>
     <sub-title lang="hu">Don Diablo</sub-title>
   </programme>
-  <programme start="20261231171801 +0000" stop="20261231172209 +0000" channel="cell-fm">
+  <programme start="20261231171801 +0000" stop="20261231172215 +0000" channel="cell-fm">
     <title lang="hu">Sub Bass Monster – Sebességmámor</title>
     <sub-title lang="hu">Sub Bass Monster</sub-title>
   </programme>
-  <programme start="20261231172209 +0000" stop="20261231172534 +0000" channel="cell-fm">
+  <programme start="20261231172215 +0000" stop="20261231172533 +0000" channel="cell-fm">
     <title lang="hu">AWS – Viszlát nyár</title>
     <sub-title lang="hu">AWS</sub-title>
+  </programme>
+  <programme start="20261231172533 +0000" stop="20261231172909 +0000" channel="cell-fm">
+    <title lang="hu">ADÉLA – Ain't In LA</title>
+    <sub-title lang="hu">ADÉLA</sub-title>
   </programme>
 </tv>
