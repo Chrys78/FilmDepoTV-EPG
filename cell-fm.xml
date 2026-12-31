@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/e2186e119987bcb2b2081f065ab5a573.jpg" />
+    <icon src="https://sendfm.com/hoes/ff1811c79a411a8d672b0b6a7c30822b.jpg" />
   </channel>
-  <programme start="20261231125324 +0000" stop="20261231125716 +0000" channel="cell-fm">
-    <title lang="hu">Szerelemről szó sem volt</title>
-    <sub-title lang="hu">ZANZIBAR</sub-title>
-  </programme>
   <programme start="20261231125716 +0000" stop="20261231130106 +0000" channel="cell-fm">
     <title lang="hu">EVERYBODY</title>
     <sub-title lang="hu">DJ BoBo</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">You Won't Forget Me</title>
     <sub-title lang="hu">La Bouche</sub-title>
   </programme>
-  <programme start="20261231130850 +0000" stop="20261231131146 +0000" channel="cell-fm">
+  <programme start="20261231130850 +0000" stop="20261231131151 +0000" channel="cell-fm">
     <title lang="hu">Cutting Shapes</title>
     <sub-title lang="hu">Don Diablo</sub-title>
   </programme>
-  <programme start="20261231131146 +0000" stop="20261231131442 +0000" channel="cell-fm">
+  <programme start="20261231131151 +0000" stop="20261231131442 +0000" channel="cell-fm">
     <title lang="hu">Bárcsak lennék</title>
     <sub-title lang="hu">Honeybeast x DÁNIELFY</sub-title>
+  </programme>
+  <programme start="20261231131442 +0000" stop="20261231131900 +0000" channel="cell-fm">
+    <title lang="hu">Sebességmámor</title>
+    <sub-title lang="hu">Sub Bass Monster</sub-title>
   </programme>
 </tv>
