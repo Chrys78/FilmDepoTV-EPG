@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/7fb92dfb9464d655be77a72d1a385ada.jpg" />
+    <icon src="https://sendfm.com/hoes/e2cd555d7e03cd3a4609a1719555acee.jpg" />
   </channel>
-  <programme start="20261231183714 +0000" stop="20261231184101 +0000" channel="cell-fm">
-    <title lang="hu">Dua Lipa – Training Season</title>
-    <sub-title lang="hu">Dua Lipa</sub-title>
-  </programme>
   <programme start="20261231184101 +0000" stop="20261231184521 +0000" channel="cell-fm">
     <title lang="hu">Lola – Lola</title>
     <sub-title lang="hu">Lola</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">BRUNO – ÖRDÖG NÓRIKA</title>
     <sub-title lang="hu">BRUNO</sub-title>
   </programme>
-  <programme start="20261231185349 +0000" stop="20261231185619 +0000" channel="cell-fm">
+  <programme start="20261231185349 +0000" stop="20261231185624 +0000" channel="cell-fm">
     <title lang="hu">JISOO – CLICK</title>
     <sub-title lang="hu">JISOO</sub-title>
   </programme>
-  <programme start="20261231185619 +0000" stop="20261231190011 +0000" channel="cell-fm">
+  <programme start="20261231185624 +0000" stop="20261231190011 +0000" channel="cell-fm">
     <title lang="hu">Mr.President – Up 'n away</title>
     <sub-title lang="hu">Mr.President</sub-title>
+  </programme>
+  <programme start="20261231190011 +0000" stop="20261231190259 +0000" channel="cell-fm">
+    <title lang="hu">Nagy Bogi – Gyorsvonat</title>
+    <sub-title lang="hu">Nagy Bogi</sub-title>
   </programme>
 </tv>
