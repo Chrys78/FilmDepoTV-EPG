@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/af0b41953bf0a99253caba08c95cd04c.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/6d9e6f2f4a8ff5c5f0bceebc-1798537662.jpg" />
   </channel>
-  <programme start="20261231192610 +0000" stop="20261231192903 +0000" channel="cell-fm">
-    <title lang="hu">David Guetta – I'm Good</title>
-    <sub-title lang="hu">David Guetta</sub-title>
-  </programme>
   <programme start="20261231192903 +0000" stop="20261231193247 +0000" channel="cell-fm">
     <title lang="hu">Khaled – C'est La Vie</title>
     <sub-title lang="hu">Khaled</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">Eldorado – Holnapután</title>
     <sub-title lang="hu">Eldorado</sub-title>
   </programme>
-  <programme start="20261231194042 +0000" stop="20261231194556 +0000" channel="cell-fm">
+  <programme start="20261231194042 +0000" stop="20261231194601 +0000" channel="cell-fm">
     <title lang="hu">Majka – Mindenki táncol</title>
     <sub-title lang="hu">Majka</sub-title>
   </programme>
-  <programme start="20261231194556 +0000" stop="20261231194845 +0000" channel="cell-fm">
+  <programme start="20261231194601 +0000" stop="20261231194843 +0000" channel="cell-fm">
     <title lang="hu">Veréb Tamás – Védőháló</title>
     <sub-title lang="hu">Veréb Tamás</sub-title>
+  </programme>
+  <programme start="20261231194843 +0000" stop="20261231195225 +0000" channel="cell-fm">
+    <title lang="hu">Olivia Rodrigo – Drop dead</title>
+    <sub-title lang="hu">Olivia Rodrigo</sub-title>
   </programme>
 </tv>
