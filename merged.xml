@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/083f66d1c8067a362e33b53c-1798535445.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/5a3a033e969e652b8f713e37-1798568206.jpg" />
   </channel>
-  <programme start="20261231193247 +0000" stop="20261231193655 +0000" channel="cell-fm">
-    <title lang="hu">La Bouche – You Won't Forget Me</title>
-    <sub-title lang="hu">La Bouche</sub-title>
-  </programme>
   <programme start="20261231193655 +0000" stop="20261231194042 +0000" channel="cell-fm">
     <title lang="hu">Eldorado – Holnapután</title>
     <sub-title lang="hu">Eldorado</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Veréb Tamás – Védőháló</title>
     <sub-title lang="hu">Veréb Tamás</sub-title>
   </programme>
-  <programme start="20261231194848 +0000" stop="20261231195229 +0000" channel="cell-fm">
+  <programme start="20261231194848 +0000" stop="20261231195235 +0000" channel="cell-fm">
     <title lang="hu">Olivia Rodrigo – Drop dead</title>
     <sub-title lang="hu">Olivia Rodrigo</sub-title>
   </programme>
-  <programme start="20261231195229 +0000" stop="20261231195522 +0000" channel="cell-fm">
+  <programme start="20261231195235 +0000" stop="20261231195521 +0000" channel="cell-fm">
     <title lang="hu">Bebe Rexha – Bebe Rexha &amp; Faithless - New Religion</title>
     <sub-title lang="hu">Bebe Rexha</sub-title>
+  </programme>
+  <programme start="20261231195521 +0000" stop="20261231200201 +0000" channel="cell-fm">
+    <title lang="hu">Elton John – Tiny Dancer</title>
+    <sub-title lang="hu">Elton John</sub-title>
   </programme>
 </tv>
