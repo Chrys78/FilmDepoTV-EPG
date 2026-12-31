@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/55faaad71d554252e20495e7e02e526a.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/59cd8c82832ab66df9efde7a-1798718614.jpg" />
   </channel>
-  <programme start="20261231200205 +0000" stop="20261231200428 +0000" channel="cell-fm">
-    <title lang="hu">Tate McRae – Just Keep Watching</title>
-    <sub-title lang="hu">Tate McRae</sub-title>
-  </programme>
   <programme start="20261231200428 +0000" stop="20261231200832 +0000" channel="cell-fm">
     <title lang="hu">Ricky Martin – María</title>
     <sub-title lang="hu">Ricky Martin</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Emir Can İğrek – Kor</title>
     <sub-title lang="hu">Emir Can İğrek</sub-title>
   </programme>
-  <programme start="20261231201523 +0000" stop="20261231201836 +0000" channel="cell-fm">
+  <programme start="20261231201523 +0000" stop="20261231201841 +0000" channel="cell-fm">
     <title lang="hu">AD Studio – Álmaimban Amerika</title>
     <sub-title lang="hu">AD Studio</sub-title>
   </programme>
-  <programme start="20261231201836 +0000" stop="20261231202137 +0000" channel="cell-fm">
+  <programme start="20261231201841 +0000" stop="20261231202136 +0000" channel="cell-fm">
     <title lang="hu">Plastikhead feat. Gáspár Laci – A szeretet él</title>
     <sub-title lang="hu">Plastikhead feat. Gáspár Laci</sub-title>
+  </programme>
+  <programme start="20261231202136 +0000" stop="20261231202502 +0000" channel="cell-fm">
+    <title lang="hu">Carrapicho – Chiki Chiki Ta</title>
+    <sub-title lang="hu">Carrapicho</sub-title>
   </programme>
 </tv>
