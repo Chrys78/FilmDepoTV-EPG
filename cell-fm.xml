@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/ccfc67828b3d28d601b99bdf94e9304a.jpg" />
+    <icon src="https://sendfm.com/hoes/e745cd81521241e55e32084dbe4a9f6b.jpg" />
   </channel>
-  <programme start="20261231154351 +0000" stop="20261231154726 +0000" channel="cell-fm">
-    <title lang="hu">Tankcsapda – Fiúk ölébe lányok</title>
-    <sub-title lang="hu">Tankcsapda</sub-title>
-  </programme>
   <programme start="20261231154726 +0000" stop="20261231155153 +0000" channel="cell-fm">
     <title lang="hu">Ismerős Arcok – Nélküled</title>
     <sub-title lang="hu">Ismerős Arcok</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">Bagossy Brothers Company – Visszajövök</title>
     <sub-title lang="hu">Bagossy Brothers Company</sub-title>
   </programme>
-  <programme start="20261231155904 +0000" stop="20261231160125 +0000" channel="cell-fm">
+  <programme start="20261231155904 +0000" stop="20261231160130 +0000" channel="cell-fm">
     <title lang="hu">MIRA – Ring, Ring</title>
     <sub-title lang="hu">MIRA</sub-title>
   </programme>
-  <programme start="20261231160125 +0000" stop="20261231160359 +0000" channel="cell-fm">
+  <programme start="20261231160130 +0000" stop="20261231160354 +0000" channel="cell-fm">
     <title lang="hu">BSW – Jégszívű lány</title>
     <sub-title lang="hu">BSW</sub-title>
+  </programme>
+  <programme start="20261231160354 +0000" stop="20261231160826 +0000" channel="cell-fm">
+    <title lang="hu">Charlie – Jég dupla whiskyvel</title>
+    <sub-title lang="hu">Charlie</sub-title>
   </programme>
 </tv>
