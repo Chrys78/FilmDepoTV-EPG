@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/ee19610ea0d94a21d7cd26da-1798721925.jpg" />
+    <icon src="https://sendfm.com/hoes/715cab5278ddf192a9baf336ddfeb6f3.jpg" />
   </channel>
-  <programme start="20261231191442 +0000" stop="20261231191849 +0000" channel="cell-fm">
-    <title lang="hu">Lady Gaga – Die With A Smile</title>
-    <sub-title lang="hu">Lady Gaga</sub-title>
-  </programme>
   <programme start="20261231191849 +0000" stop="20261231192256 +0000" channel="cell-fm">
     <title lang="hu">ÁKOS – KERESEM AZ UTAM</title>
     <sub-title lang="hu">ÁKOS</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">David Guetta – I'm Good</title>
     <sub-title lang="hu">David Guetta</sub-title>
   </programme>
-  <programme start="20261231192903 +0000" stop="20261231193241 +0000" channel="cell-fm">
+  <programme start="20261231192903 +0000" stop="20261231193247 +0000" channel="cell-fm">
     <title lang="hu">Khaled – C'est La Vie</title>
     <sub-title lang="hu">Khaled</sub-title>
   </programme>
-  <programme start="20261231193241 +0000" stop="20261231193645 +0000" channel="cell-fm">
+  <programme start="20261231193247 +0000" stop="20261231193650 +0000" channel="cell-fm">
     <title lang="hu">La Bouche – You Won't Forget Me</title>
     <sub-title lang="hu">La Bouche</sub-title>
+  </programme>
+  <programme start="20261231193650 +0000" stop="20261231194039 +0000" channel="cell-fm">
+    <title lang="hu">Eldorado – Holnapután</title>
+    <sub-title lang="hu">Eldorado</sub-title>
   </programme>
 </tv>
