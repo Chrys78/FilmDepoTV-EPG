@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/49e49d226d232c21e560f31e-1798717602.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/d10950b4174d476ffcface6c-1798568380.jpg" />
   </channel>
-  <programme start="20261231203507 +0000" stop="20261231203911 +0000" channel="cell-fm">
-    <title lang="hu">REBECCA – ZATRA ANAO</title>
-    <sub-title lang="hu">REBECCA</sub-title>
-  </programme>
   <programme start="20261231203911 +0000" stop="20261231204211 +0000" channel="cell-fm">
     <title lang="hu">Bereczki Zoltán – Kerek egész</title>
     <sub-title lang="hu">Bereczki Zoltán</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Dj Szatmári feat Jucus – Égess el</title>
     <sub-title lang="hu">Dj Szatmári feat Jucus</sub-title>
   </programme>
-  <programme start="20261231204809 +0000" stop="20261231205057 +0000" channel="cell-fm">
+  <programme start="20261231204809 +0000" stop="20261231205102 +0000" channel="cell-fm">
     <title lang="hu">Alex Kenji – Bambole</title>
     <sub-title lang="hu">Alex Kenji</sub-title>
   </programme>
-  <programme start="20261231205057 +0000" stop="20261231205437 +0000" channel="cell-fm">
+  <programme start="20261231205102 +0000" stop="20261231205432 +0000" channel="cell-fm">
     <title lang="hu">SAM SMITH – Diamonds</title>
     <sub-title lang="hu">SAM SMITH</sub-title>
+  </programme>
+  <programme start="20261231205432 +0000" stop="20261231205843 +0000" channel="cell-fm">
+    <title lang="hu">Jennifer Lopez – I'm Into You ft. Lil Wayne</title>
+    <sub-title lang="hu">Jennifer Lopez</sub-title>
   </programme>
 </tv>
