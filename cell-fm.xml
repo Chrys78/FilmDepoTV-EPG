@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/luister/cell-fm" />
+    <icon src="https://sendfm.com/hoes/0c16db647e40b3488697c13beb8b5791.jpg" />
   </channel>
-  <programme start="20261231132632 +0000" stop="20261231133116 +0000" channel="cell-fm">
-    <title lang="hu">67-es út</title>
-    <sub-title lang="hu">Republic</sub-title>
-  </programme>
   <programme start="20261231133116 +0000" stop="20261231133735 +0000" channel="cell-fm">
     <title lang="hu">Vándor</title>
     <sub-title lang="hu">Lord</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">Lelkünkből</title>
     <sub-title lang="hu">Edda</sub-title>
   </programme>
-  <programme start="20261231134624 +0000" stop="20261231135110 +0000" channel="cell-fm">
+  <programme start="20261231134624 +0000" stop="20261231135115 +0000" channel="cell-fm">
     <title lang="hu">Nélküled</title>
     <sub-title lang="hu">Ismerős Arcok</sub-title>
   </programme>
-  <programme start="20261231135110 +0000" stop="20261231135341 +0000" channel="cell-fm">
+  <programme start="20261231135115 +0000" stop="20261231135342 +0000" channel="cell-fm">
     <title lang="hu">Moretti</title>
     <sub-title lang="hu">Ewing x Akan</sub-title>
+  </programme>
+  <programme start="20261231135342 +0000" stop="20261231135714 +0000" channel="cell-fm">
+    <title lang="hu">Olyan Ő</title>
+    <sub-title lang="hu">Bagossy Brothers Company</sub-title>
   </programme>
 </tv>
