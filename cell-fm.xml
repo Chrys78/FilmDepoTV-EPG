@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/d4919c23359a3eb7f1b3a4fd82d98708.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/97d8f8854d010a1a332d68e9-1798552353.jpg" />
   </channel>
-  <programme start="20261231141516 +0000" stop="20261231141829 +0000" channel="cell-fm">
-    <title lang="hu">ROAD – Világcsavargó</title>
-    <sub-title lang="hu">ROAD</sub-title>
-  </programme>
   <programme start="20261231141829 +0000" stop="20261231142203 +0000" channel="cell-fm">
     <title lang="hu">SAM SMITH – Diamonds</title>
     <sub-title lang="hu">SAM SMITH</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">Lady Gaga – Abracadabra</title>
     <sub-title lang="hu">Lady Gaga</sub-title>
   </programme>
-  <programme start="20261231142857 +0000" stop="20261231143131 +0000" channel="cell-fm">
+  <programme start="20261231142857 +0000" stop="20261231143136 +0000" channel="cell-fm">
     <title lang="hu">Byealex – Bangkok</title>
     <sub-title lang="hu">Byealex</sub-title>
   </programme>
-  <programme start="20261231143131 +0000" stop="20261231143422 +0000" channel="cell-fm">
+  <programme start="20261231143136 +0000" stop="20261231143416 +0000" channel="cell-fm">
     <title lang="hu">Dzsúdló – STRESSZ</title>
     <sub-title lang="hu">Dzsúdló</sub-title>
+  </programme>
+  <programme start="20261231143416 +0000" stop="20261231143753 +0000" channel="cell-fm">
+    <title lang="hu">Justice – Flower In A Hurricane</title>
+    <sub-title lang="hu">Justice</sub-title>
   </programme>
 </tv>
