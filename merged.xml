@@ -225436,30 +225436,30 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/59cd8c82832ab66df9efde7a-1798718614.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/57d9b011a45dec4a87e627bb-1798721336.jpg" />
   </channel>
-  <programme start="20261231115246 +0000" stop="20261231115627 +0000" channel="cell-fm">
-    <title lang="hu">Personal Jesus</title>
-    <sub-title lang="hu">Depeche Mode</sub-title>
+  <programme start="20261231124056 +0000" stop="20261231124447 +0000" channel="cell-fm">
+    <title lang="hu">Dübörög a ház</title>
+    <sub-title lang="hu">Emergency House</sub-title>
   </programme>
-  <programme start="20261231115627 +0000" stop="20261231120014 +0000" channel="cell-fm">
-    <title lang="hu">Diamonds</title>
-    <sub-title lang="hu">SAM SMITH</sub-title>
+  <programme start="20261231124447 +0000" stop="20261231124656 +0000" channel="cell-fm">
+    <title lang="hu">ÖRDÖG NÓRIKA</title>
+    <sub-title lang="hu">BRUNO</sub-title>
   </programme>
-  <programme start="20261231120014 +0000" stop="20261231120334 +0000" channel="cell-fm">
-    <title lang="hu">Espresso</title>
-    <sub-title lang="hu">Sabrina Carpenter</sub-title>
+  <programme start="20261231124656 +0000" stop="20261231125033 +0000" channel="cell-fm">
+    <title lang="hu">A hold dala</title>
+    <sub-title lang="hu">Lotfi Begi x Náksi feat. ÁMOKFUTÓK, DR BRS</sub-title>
   </programme>
-  <programme start="20261231120334 +0000" stop="20261231120826 +0000" channel="cell-fm">
-    <title lang="hu">Jég dupla whiskyvel</title>
-    <sub-title lang="hu">Charlie</sub-title>
+  <programme start="20261231125033 +0000" stop="20261231125324 +0000" channel="cell-fm">
+    <title lang="hu">Bebe Rexha &amp; Faithless - New Religion</title>
+    <sub-title lang="hu">Bebe Rexha</sub-title>
   </programme>
-  <programme start="20261231120826 +0000" stop="20261231121108 +0000" channel="cell-fm">
-    <title lang="hu">Gyorsvonat</title>
-    <sub-title lang="hu">Nagy Bogi</sub-title>
+  <programme start="20261231125324 +0000" stop="20261231125712 +0000" channel="cell-fm">
+    <title lang="hu">Szerelemről szó sem volt</title>
+    <sub-title lang="hu">ZANZIBAR</sub-title>
   </programme>
-  <programme start="20261231121108 +0000" stop="20261231121437 +0000" channel="cell-fm">
-    <title lang="hu">Chiki Chiki Ta</title>
-    <sub-title lang="hu">Carrapicho</sub-title>
+  <programme start="20261231125712 +0000" stop="20261231130101 +0000" channel="cell-fm">
+    <title lang="hu">EVERYBODY</title>
+    <sub-title lang="hu">DJ BoBo</sub-title>
   </programme>
 </tv>
