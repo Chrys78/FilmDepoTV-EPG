@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/6373437f2169a2c99ac523e7b50e3ded.jpg" />
+    <icon src="https://sendfm.com/luister/cell-fm" />
   </channel>
-  <programme start="20261231201523 +0000" stop="20261231201841 +0000" channel="cell-fm">
-    <title lang="hu">AD Studio – Álmaimban Amerika</title>
-    <sub-title lang="hu">AD Studio</sub-title>
-  </programme>
   <programme start="20261231201841 +0000" stop="20261231202141 +0000" channel="cell-fm">
     <title lang="hu">Plastikhead feat. Gáspár Laci – A szeretet él</title>
     <sub-title lang="hu">Plastikhead feat. Gáspár Laci</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">José Feliciano – Por Qué Te Tengo Que Olvidar?</title>
     <sub-title lang="hu">José Feliciano</sub-title>
   </programme>
-  <programme start="20261231202909 +0000" stop="20261231203141 +0000" channel="cell-fm">
+  <programme start="20261231202909 +0000" stop="20261231203146 +0000" channel="cell-fm">
     <title lang="hu">Sia – Showman</title>
     <sub-title lang="hu">Sia</sub-title>
   </programme>
-  <programme start="20261231203141 +0000" stop="20261231203502 +0000" channel="cell-fm">
+  <programme start="20261231203146 +0000" stop="20261231203502 +0000" channel="cell-fm">
     <title lang="hu">Bestiák – Fáj még, ha néha felhívsz</title>
     <sub-title lang="hu">Bestiák</sub-title>
+  </programme>
+  <programme start="20261231203502 +0000" stop="20261231203907 +0000" channel="cell-fm">
+    <title lang="hu">REBECCA – ZATRA ANAO</title>
+    <sub-title lang="hu">REBECCA</sub-title>
   </programme>
 </tv>
