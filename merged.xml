@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/eb973d0984e9df4777727fd4586748c9.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/9d1fbf433a9e1c3231cce0fe-1798542541.jpg" />
   </channel>
-  <programme start="20261231161139 +0000" stop="20261231161459 +0000" channel="cell-fm">
-    <title lang="hu">Sabrina Carpenter – Espresso</title>
-    <sub-title lang="hu">Sabrina Carpenter</sub-title>
-  </programme>
   <programme start="20261231161459 +0000" stop="20261231161755 +0000" channel="cell-fm">
     <title lang="hu">Timbaland – Apologize ft. OneRepublic</title>
     <sub-title lang="hu">Timbaland</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">ATB x Topic x A7S – Your Love (9PM)</title>
     <sub-title lang="hu">ATB x Topic x A7S</sub-title>
   </programme>
-  <programme start="20261231162412 +0000" stop="20261231162723 +0000" channel="cell-fm">
+  <programme start="20261231162412 +0000" stop="20261231162728 +0000" channel="cell-fm">
     <title lang="hu">BETON.HOFI x HUNDRED SINS – HELLO HELLO</title>
     <sub-title lang="hu">BETON.HOFI x HUNDRED SINS</sub-title>
   </programme>
-  <programme start="20261231162723 +0000" stop="20261231163030 +0000" channel="cell-fm">
+  <programme start="20261231162728 +0000" stop="20261231163026 +0000" channel="cell-fm">
     <title lang="hu">Zatrok+Drewand+Popovics – Nagy utazás</title>
     <sub-title lang="hu">Zatrok+Drewand+Popovics</sub-title>
+  </programme>
+  <programme start="20261231163026 +0000" stop="20261231163336 +0000" channel="cell-fm">
+    <title lang="hu">KATSEYE – ANIMAL</title>
+    <sub-title lang="hu">KATSEYE</sub-title>
   </programme>
 </tv>
