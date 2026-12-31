@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/abdb8ba10498bdc8f2f2e3bf7232a85e.jpg" />
+    <icon src="https://sendfm.com/hoes/085a83f3216e6efc711fb21046f6ab7d.jpg" />
   </channel>
-  <programme start="20261231171127 +0000" stop="20261231171459 +0000" channel="cell-fm">
-    <title lang="hu">Justin Bieber – Ghost</title>
-    <sub-title lang="hu">Justin Bieber</sub-title>
-  </programme>
   <programme start="20261231171459 +0000" stop="20261231171801 +0000" channel="cell-fm">
     <title lang="hu">Don Diablo – Cutting Shapes</title>
     <sub-title lang="hu">Don Diablo</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">AWS – Viszlát nyár</title>
     <sub-title lang="hu">AWS</sub-title>
   </programme>
-  <programme start="20261231172538 +0000" stop="20261231172909 +0000" channel="cell-fm">
+  <programme start="20261231172538 +0000" stop="20261231172914 +0000" channel="cell-fm">
     <title lang="hu">ADÉLA – Ain't In LA</title>
     <sub-title lang="hu">ADÉLA</sub-title>
   </programme>
-  <programme start="20261231172909 +0000" stop="20261231173300 +0000" channel="cell-fm">
+  <programme start="20261231172914 +0000" stop="20261231173301 +0000" channel="cell-fm">
     <title lang="hu">ZANZIBAR – Szerelemről szó sem volt</title>
     <sub-title lang="hu">ZANZIBAR</sub-title>
+  </programme>
+  <programme start="20261231173301 +0000" stop="20261231173711 +0000" channel="cell-fm">
+    <title lang="hu">Holdviola – Bánat utca</title>
+    <sub-title lang="hu">Holdviola</sub-title>
   </programme>
 </tv>
