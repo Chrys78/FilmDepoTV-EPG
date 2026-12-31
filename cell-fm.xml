@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/34282b096ef26f9838e7626031728993.jpg" />
+    <icon src="https://sendfm.com/hoes/8fc7bd33025cc470f7e10847c65105c9.jpg" />
   </channel>
-  <programme start="20261231202909 +0000" stop="20261231203146 +0000" channel="cell-fm">
-    <title lang="hu">Sia – Showman</title>
-    <sub-title lang="hu">Sia</sub-title>
-  </programme>
   <programme start="20261231203146 +0000" stop="20261231203507 +0000" channel="cell-fm">
     <title lang="hu">Bestiák – Fáj még, ha néha felhívsz</title>
     <sub-title lang="hu">Bestiák</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">Bereczki Zoltán – Kerek egész</title>
     <sub-title lang="hu">Bereczki Zoltán</sub-title>
   </programme>
-  <programme start="20261231204211 +0000" stop="20261231204431 +0000" channel="cell-fm">
+  <programme start="20261231204211 +0000" stop="20261231204437 +0000" channel="cell-fm">
     <title lang="hu">Sam Feldt – Heart Like Mine</title>
     <sub-title lang="hu">Sam Feldt</sub-title>
   </programme>
-  <programme start="20261231204431 +0000" stop="20261231204805 +0000" channel="cell-fm">
+  <programme start="20261231204437 +0000" stop="20261231204804 +0000" channel="cell-fm">
     <title lang="hu">Dj Szatmári feat Jucus – Égess el</title>
     <sub-title lang="hu">Dj Szatmári feat Jucus</sub-title>
+  </programme>
+  <programme start="20261231204804 +0000" stop="20261231205058 +0000" channel="cell-fm">
+    <title lang="hu">Alex Kenji – Bambole</title>
+    <sub-title lang="hu">Alex Kenji</sub-title>
   </programme>
 </tv>
