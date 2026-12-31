@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/59cd8c82832ab66df9efde7a-1798718614.jpg" />
+    <icon src="https://sendfm.com/hoes/f0366359b4a1ea00dbf1f43ef8dac1a9.jpg" />
   </channel>
-  <programme start="20261231135347 +0000" stop="20261231135719 +0000" channel="cell-fm">
-    <title lang="hu">Bagossy Brothers Company – Olyan Ő</title>
-    <sub-title lang="hu">Bagossy Brothers Company</sub-title>
-  </programme>
   <programme start="20261231135719 +0000" stop="20261231135958 +0000" channel="cell-fm">
     <title lang="hu">KAMRAD – Be Mine</title>
     <sub-title lang="hu">KAMRAD</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">Charlie – Jég dupla whiskyvel</title>
     <sub-title lang="hu">Charlie</sub-title>
   </programme>
-  <programme start="20261231140823 +0000" stop="20261231141148 +0000" channel="cell-fm">
+  <programme start="20261231140823 +0000" stop="20261231141152 +0000" channel="cell-fm">
     <title lang="hu">Justin Bieber – Ghost</title>
     <sub-title lang="hu">Justin Bieber</sub-title>
   </programme>
-  <programme start="20261231141148 +0000" stop="20261231141514 +0000" channel="cell-fm">
+  <programme start="20261231141152 +0000" stop="20261231141511 +0000" channel="cell-fm">
     <title lang="hu">Carrapicho – Chiki Chiki Ta</title>
     <sub-title lang="hu">Carrapicho</sub-title>
+  </programme>
+  <programme start="20261231141511 +0000" stop="20261231141823 +0000" channel="cell-fm">
+    <title lang="hu">ROAD – Világcsavargó</title>
+    <sub-title lang="hu">ROAD</sub-title>
   </programme>
 </tv>
