@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/d55dc5a637c71a6dff264eae-1798717417.jpg" />
+    <icon src="https://sendfm.com/hoes/e745cd81521241e55e32084dbe4a9f6b.jpg" />
   </channel>
-  <programme start="20261231134021 +0000" stop="20261231134624 +0000" channel="cell-fm">
-    <title lang="hu">Edda – Lelkünkből</title>
-    <sub-title lang="hu">Edda</sub-title>
-  </programme>
   <programme start="20261231134624 +0000" stop="20261231135115 +0000" channel="cell-fm">
     <title lang="hu">Ismerős Arcok – Nélküled</title>
     <sub-title lang="hu">Ismerős Arcok</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">Bagossy Brothers Company – Olyan Ő</title>
     <sub-title lang="hu">Bagossy Brothers Company</sub-title>
   </programme>
-  <programme start="20261231135719 +0000" stop="20261231135954 +0000" channel="cell-fm">
+  <programme start="20261231135719 +0000" stop="20261231135958 +0000" channel="cell-fm">
     <title lang="hu">KAMRAD – Be Mine</title>
     <sub-title lang="hu">KAMRAD</sub-title>
   </programme>
-  <programme start="20261231135954 +0000" stop="20261231140348 +0000" channel="cell-fm">
+  <programme start="20261231135958 +0000" stop="20261231140347 +0000" channel="cell-fm">
     <title lang="hu">Doja Cat – Say So</title>
     <sub-title lang="hu">Doja Cat</sub-title>
+  </programme>
+  <programme start="20261231140347 +0000" stop="20261231140819 +0000" channel="cell-fm">
+    <title lang="hu">Charlie – Jég dupla whiskyvel</title>
+    <sub-title lang="hu">Charlie</sub-title>
   </programme>
 </tv>
