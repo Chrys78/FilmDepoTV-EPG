@@ -36,7 +36,8 @@ def add_programme(root, start, stop, title, artist):
         "stop": xmltime(stop),
         "channel": "cell-fm"
     })
-    ET.SubElement(p, "title", {"lang": "hu"}).text = title
+    display_title = f"{artist} – {title}" if artist else title
+    ET.SubElement(p, "title", {"lang": "hu"}).text = display_title
     if artist:
         ET.SubElement(p, "sub-title", {"lang": "hu"}).text = artist
 
