@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/085a83f3216e6efc711fb21046f6ab7d.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/a8081f090dec7ec906589684-1798634960.jpg" />
   </channel>
-  <programme start="20261231171459 +0000" stop="20261231171801 +0000" channel="cell-fm">
-    <title lang="hu">Don Diablo – Cutting Shapes</title>
-    <sub-title lang="hu">Don Diablo</sub-title>
-  </programme>
   <programme start="20261231171801 +0000" stop="20261231172215 +0000" channel="cell-fm">
     <title lang="hu">Sub Bass Monster – Sebességmámor</title>
     <sub-title lang="hu">Sub Bass Monster</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">ADÉLA – Ain't In LA</title>
     <sub-title lang="hu">ADÉLA</sub-title>
   </programme>
-  <programme start="20261231172914 +0000" stop="20261231173301 +0000" channel="cell-fm">
+  <programme start="20261231172914 +0000" stop="20261231173306 +0000" channel="cell-fm">
     <title lang="hu">ZANZIBAR – Szerelemről szó sem volt</title>
     <sub-title lang="hu">ZANZIBAR</sub-title>
   </programme>
-  <programme start="20261231173301 +0000" stop="20261231173711 +0000" channel="cell-fm">
+  <programme start="20261231173306 +0000" stop="20261231173706 +0000" channel="cell-fm">
     <title lang="hu">Holdviola – Bánat utca</title>
     <sub-title lang="hu">Holdviola</sub-title>
+  </programme>
+  <programme start="20261231173706 +0000" stop="20261231174056 +0000" channel="cell-fm">
+    <title lang="hu">S Club – Don't Stop Movin</title>
+    <sub-title lang="hu">S Club</sub-title>
   </programme>
 </tv>
