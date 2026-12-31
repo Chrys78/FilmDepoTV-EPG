@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/8d829229c6a6d32675230c2a-1798631348.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/ee19610ea0d94a21d7cd26da-1798721925.jpg" />
   </channel>
-  <programme start="20261231191221 +0000" stop="20261231191442 +0000" channel="cell-fm">
-    <title lang="hu">Eden Golan – Taxi</title>
-    <sub-title lang="hu">Eden Golan</sub-title>
-  </programme>
   <programme start="20261231191442 +0000" stop="20261231191849 +0000" channel="cell-fm">
     <title lang="hu">Lady Gaga – Die With A Smile</title>
     <sub-title lang="hu">Lady Gaga</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">ValMar feat. Szikora Robi – Úristen</title>
     <sub-title lang="hu">ValMar feat. Szikora Robi</sub-title>
   </programme>
-  <programme start="20261231192610 +0000" stop="20261231192858 +0000" channel="cell-fm">
+  <programme start="20261231192610 +0000" stop="20261231192903 +0000" channel="cell-fm">
     <title lang="hu">David Guetta – I'm Good</title>
     <sub-title lang="hu">David Guetta</sub-title>
   </programme>
-  <programme start="20261231192858 +0000" stop="20261231193243 +0000" channel="cell-fm">
+  <programme start="20261231192903 +0000" stop="20261231193241 +0000" channel="cell-fm">
     <title lang="hu">Khaled – C'est La Vie</title>
     <sub-title lang="hu">Khaled</sub-title>
+  </programme>
+  <programme start="20261231193241 +0000" stop="20261231193645 +0000" channel="cell-fm">
+    <title lang="hu">La Bouche – You Won't Forget Me</title>
+    <sub-title lang="hu">La Bouche</sub-title>
   </programme>
 </tv>
