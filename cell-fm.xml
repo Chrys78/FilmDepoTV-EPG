@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/67e204195d1c92221ef2b34d787704c7.jpg" />
+    <icon src="https://sendfm.com/hoes/08b019834301929d4e1ae170cf2306c7.jpg" />
   </channel>
-  <programme start="20261231173306 +0000" stop="20261231173711 +0000" channel="cell-fm">
-    <title lang="hu">Holdviola – Bánat utca</title>
-    <sub-title lang="hu">Holdviola</sub-title>
-  </programme>
   <programme start="20261231173711 +0000" stop="20261231174059 +0000" channel="cell-fm">
     <title lang="hu">S Club – Don't Stop Movin</title>
     <sub-title lang="hu">S Club</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">Make The Girls Dance Records – HUGEL, French Montana, David Guetta, Aidan Martin - Shine</title>
     <sub-title lang="hu">Make The Girls Dance Records</sub-title>
   </programme>
-  <programme start="20261231174619 +0000" stop="20261231174930 +0000" channel="cell-fm">
+  <programme start="20261231174619 +0000" stop="20261231174936 +0000" channel="cell-fm">
     <title lang="hu">RAYE – WHERE IS MY HUSBAND!</title>
     <sub-title lang="hu">RAYE</sub-title>
   </programme>
-  <programme start="20261231174930 +0000" stop="20261231175225 +0000" channel="cell-fm">
+  <programme start="20261231174936 +0000" stop="20261231175223 +0000" channel="cell-fm">
     <title lang="hu">Tarány Tamás – Most így a jó</title>
     <sub-title lang="hu">Tarány Tamás</sub-title>
+  </programme>
+  <programme start="20261231175223 +0000" stop="20261231175557 +0000" channel="cell-fm">
+    <title lang="hu">Fiesta – Bonita</title>
+    <sub-title lang="hu">Fiesta</sub-title>
   </programme>
 </tv>
