@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/bb634e3866ea39fffab8c46c-1798552528.jpg" />
+    <icon src="https://sendfm.com/hoes/5078dd056c81e5d6610c64ae27c5f650.jpg" />
   </channel>
-  <programme start="20261231175228 +0000" stop="20261231175600 +0000" channel="cell-fm">
-    <title lang="hu">Fiesta – Bonita</title>
-    <sub-title lang="hu">Fiesta</sub-title>
-  </programme>
   <programme start="20261231175600 +0000" stop="20261231180107 +0000" channel="cell-fm">
     <title lang="hu">Neoton Família – Kétszázhúsz felett</title>
     <sub-title lang="hu">Neoton Família</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Jazzy, Spriitzz – Can't Deny It</title>
     <sub-title lang="hu">Jazzy, Spriitzz</sub-title>
   </programme>
-  <programme start="20261231180858 +0000" stop="20261231181219 +0000" channel="cell-fm">
+  <programme start="20261231180858 +0000" stop="20261231181224 +0000" channel="cell-fm">
     <title lang="hu">Bagossy Brothers Company – Olyan Ő</title>
     <sub-title lang="hu">Bagossy Brothers Company</sub-title>
   </programme>
-  <programme start="20261231181219 +0000" stop="20261231181615 +0000" channel="cell-fm">
+  <programme start="20261231181224 +0000" stop="20261231181614 +0000" channel="cell-fm">
     <title lang="hu">MILEY – Bass Persuades</title>
     <sub-title lang="hu">MILEY</sub-title>
+  </programme>
+  <programme start="20261231181614 +0000" stop="20261231181918 +0000" channel="cell-fm">
+    <title lang="hu">L.L. Junior x Brenka x LazLock – Mintha mellettem járnál</title>
+    <sub-title lang="hu">L.L. Junior x Brenka x LazLock</sub-title>
   </programme>
 </tv>
