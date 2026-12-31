@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/f1b9da4aa4c6170204d9be3452189ec8.jpg" />
+    <icon src="https://sendfm.com/hoes/cd81827b3422a508e0d3bcff34acff7f.jpg" />
   </channel>
-  <programme start="20261231180107 +0000" stop="20261231180604 +0000" channel="cell-fm">
-    <title lang="hu">Eminem – Houdini</title>
-    <sub-title lang="hu">Eminem</sub-title>
-  </programme>
   <programme start="20261231180604 +0000" stop="20261231180858 +0000" channel="cell-fm">
     <title lang="hu">Jazzy, Spriitzz – Can't Deny It</title>
     <sub-title lang="hu">Jazzy, Spriitzz</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">MILEY – Bass Persuades</title>
     <sub-title lang="hu">MILEY</sub-title>
   </programme>
-  <programme start="20261231181619 +0000" stop="20261231181917 +0000" channel="cell-fm">
+  <programme start="20261231181619 +0000" stop="20261231181922 +0000" channel="cell-fm">
     <title lang="hu">L.L. Junior x Brenka x LazLock – Mintha mellettem járnál</title>
     <sub-title lang="hu">L.L. Junior x Brenka x LazLock</sub-title>
   </programme>
-  <programme start="20261231181917 +0000" stop="20261231182240 +0000" channel="cell-fm">
+  <programme start="20261231181922 +0000" stop="20261231182238 +0000" channel="cell-fm">
     <title lang="hu">Parno Graszt – Már nem szédülök</title>
     <sub-title lang="hu">Parno Graszt</sub-title>
+  </programme>
+  <programme start="20261231182238 +0000" stop="20261231182545 +0000" channel="cell-fm">
+    <title lang="hu">BSW ft. Kristof Rebeka – Boldogtalanság</title>
+    <sub-title lang="hu">BSW ft. Kristof Rebeka</sub-title>
   </programme>
 </tv>
