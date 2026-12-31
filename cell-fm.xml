@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/c1a00ceacfe0db22624c8c31ef1a1b31.jpg" />
+    <icon src="https://sendfm.com/hoes/0c16db647e40b3488697c13beb8b5791.jpg" />
   </channel>
-  <programme start="20261231174619 +0000" stop="20261231174936 +0000" channel="cell-fm">
-    <title lang="hu">RAYE – WHERE IS MY HUSBAND!</title>
-    <sub-title lang="hu">RAYE</sub-title>
-  </programme>
   <programme start="20261231174936 +0000" stop="20261231175228 +0000" channel="cell-fm">
     <title lang="hu">Tarány Tamás – Most így a jó</title>
     <sub-title lang="hu">Tarány Tamás</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">Neoton Família – Kétszázhúsz felett</title>
     <sub-title lang="hu">Neoton Família</sub-title>
   </programme>
-  <programme start="20261231180107 +0000" stop="20261231180600 +0000" channel="cell-fm">
+  <programme start="20261231180107 +0000" stop="20261231180604 +0000" channel="cell-fm">
     <title lang="hu">Eminem – Houdini</title>
     <sub-title lang="hu">Eminem</sub-title>
   </programme>
-  <programme start="20261231180600 +0000" stop="20261231180852 +0000" channel="cell-fm">
+  <programme start="20261231180604 +0000" stop="20261231180853 +0000" channel="cell-fm">
     <title lang="hu">Jazzy, Spriitzz – Can't Deny It</title>
     <sub-title lang="hu">Jazzy, Spriitzz</sub-title>
+  </programme>
+  <programme start="20261231180853 +0000" stop="20261231181223 +0000" channel="cell-fm">
+    <title lang="hu">Bagossy Brothers Company – Olyan Ő</title>
+    <sub-title lang="hu">Bagossy Brothers Company</sub-title>
   </programme>
 </tv>
