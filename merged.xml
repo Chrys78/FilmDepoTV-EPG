@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/3d080101eb6ecbcca236bc5aa602f5ce.jpg" />
+    <icon src="https://sendfm.com/hoes/40229062c5d4472bae387eed42cc4041.jpg" />
   </channel>
-  <programme start="20261231204211 +0000" stop="20261231204437 +0000" channel="cell-fm">
-    <title lang="hu">Sam Feldt – Heart Like Mine</title>
-    <sub-title lang="hu">Sam Feldt</sub-title>
-  </programme>
   <programme start="20261231204437 +0000" stop="20261231204809 +0000" channel="cell-fm">
     <title lang="hu">Dj Szatmári feat Jucus – Égess el</title>
     <sub-title lang="hu">Dj Szatmári feat Jucus</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">SAM SMITH – Diamonds</title>
     <sub-title lang="hu">SAM SMITH</sub-title>
   </programme>
-  <programme start="20261231205436 +0000" stop="20261231205846 +0000" channel="cell-fm">
+  <programme start="20261231205436 +0000" stop="20261231205851 +0000" channel="cell-fm">
     <title lang="hu">Jennifer Lopez – I'm Into You ft. Lil Wayne</title>
     <sub-title lang="hu">Jennifer Lopez</sub-title>
   </programme>
-  <programme start="20261231205846 +0000" stop="20261231210223 +0000" channel="cell-fm">
+  <programme start="20261231205851 +0000" stop="20261231210223 +0000" channel="cell-fm">
     <title lang="hu">DR BRS X Fekete Vonat feat. Halott Pénz – Hol van az a lány</title>
     <sub-title lang="hu">DR BRS X Fekete Vonat feat. Halott Pénz</sub-title>
+  </programme>
+  <programme start="20261231210223 +0000" stop="20261231210632 +0000" channel="cell-fm">
+    <title lang="hu">4 F Club – Balatoni Láz</title>
+    <sub-title lang="hu">4 F Club</sub-title>
   </programme>
 </tv>
