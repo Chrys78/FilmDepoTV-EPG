@@ -2,10 +2,10 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/23ba0a613f8834fd163357aa-1798538876.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/f43dec7513e08059e4fafca9-1798709473.jpg" />
   </channel>
-  <programme start="20261231023506 +0000" stop="20261231023832 +0000" channel="cell-fm">
-    <title lang="hu">Wolves</title>
-    <sub-title lang="hu">Selena Gomez</sub-title>
+  <programme start="20261231094742 +0000" stop="20261231095102 +0000" channel="cell-fm">
+    <title lang="hu">Espresso</title>
+    <sub-title lang="hu">Sabrina Carpenter</sub-title>
   </programme>
 </tv>
