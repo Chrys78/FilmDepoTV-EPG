@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/d344dfed0acaf7701fbcb091b00af06c.jpg" />
+    <icon src="https://sendfm.com/hoes/99ce79d9596c874ee8099ca7928e2f1d.jpg" />
   </channel>
-  <programme start="20261231190306 +0000" stop="20261231190609 +0000" channel="cell-fm">
-    <title lang="hu">Joel Corry &amp; Tom Grennan – Lionheart</title>
-    <sub-title lang="hu">Joel Corry &amp; Tom Grennan</sub-title>
-  </programme>
   <programme start="20261231190609 +0000" stop="20261231191010 +0000" channel="cell-fm">
     <title lang="hu">Gabi – Nincs Bírás</title>
     <sub-title lang="hu">Gabi</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Eden Golan – Taxi</title>
     <sub-title lang="hu">Eden Golan</sub-title>
   </programme>
-  <programme start="20261231191442 +0000" stop="20261231191844 +0000" channel="cell-fm">
+  <programme start="20261231191442 +0000" stop="20261231191849 +0000" channel="cell-fm">
     <title lang="hu">Lady Gaga – Die With A Smile</title>
     <sub-title lang="hu">Lady Gaga</sub-title>
   </programme>
-  <programme start="20261231191844 +0000" stop="20261231192255 +0000" channel="cell-fm">
+  <programme start="20261231191849 +0000" stop="20261231192251 +0000" channel="cell-fm">
     <title lang="hu">ÁKOS – KERESEM AZ UTAM</title>
     <sub-title lang="hu">ÁKOS</sub-title>
+  </programme>
+  <programme start="20261231192251 +0000" stop="20261231192610 +0000" channel="cell-fm">
+    <title lang="hu">ValMar feat. Szikora Robi – Úristen</title>
+    <sub-title lang="hu">ValMar feat. Szikora Robi</sub-title>
   </programme>
 </tv>
