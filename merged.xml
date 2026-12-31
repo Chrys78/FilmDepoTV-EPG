@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/luister/cell-fm" />
+    <icon src="https://sendfm.com/hoes/279f294a6476a71fbecf456689c47707.jpg" />
   </channel>
-  <programme start="20261231130106 +0000" stop="20261231130444 +0000" channel="cell-fm">
-    <title lang="hu">Brother Louie</title>
-    <sub-title lang="hu">Modern Talking</sub-title>
-  </programme>
   <programme start="20261231130444 +0000" stop="20261231130850 +0000" channel="cell-fm">
     <title lang="hu">You Won't Forget Me</title>
     <sub-title lang="hu">La Bouche</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Bárcsak lennék</title>
     <sub-title lang="hu">Honeybeast x DÁNIELFY</sub-title>
   </programme>
-  <programme start="20261231131447 +0000" stop="20261231131901 +0000" channel="cell-fm">
+  <programme start="20261231131447 +0000" stop="20261231131905 +0000" channel="cell-fm">
     <title lang="hu">Sebességmámor</title>
     <sub-title lang="hu">Sub Bass Monster</sub-title>
   </programme>
-  <programme start="20261231131901 +0000" stop="20261231132247 +0000" channel="cell-fm">
+  <programme start="20261231131905 +0000" stop="20261231132247 +0000" channel="cell-fm">
     <title lang="hu">Ragyog a világ</title>
     <sub-title lang="hu">Delta</sub-title>
+  </programme>
+  <programme start="20261231132247 +0000" stop="20261231132627 +0000" channel="cell-fm">
+    <title lang="hu">Fiúk ölébe lányok</title>
+    <sub-title lang="hu">Tankcsapda</sub-title>
   </programme>
 </tv>
