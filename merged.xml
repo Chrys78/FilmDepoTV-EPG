@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/19bb9fa875b94bbc20000751-1798614094.jpg" />
+    <icon src="https://sendfm.com/hoes/60c393f57bcf405ba857dd081650341f.jpg" />
   </channel>
-  <programme start="20261231184521 +0000" stop="20261231185140 +0000" channel="cell-fm">
-    <title lang="hu">Lord – Vándor</title>
-    <sub-title lang="hu">Lord</sub-title>
-  </programme>
   <programme start="20261231185140 +0000" stop="20261231185349 +0000" channel="cell-fm">
     <title lang="hu">BRUNO – ÖRDÖG NÓRIKA</title>
     <sub-title lang="hu">BRUNO</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Mr.President – Up 'n away</title>
     <sub-title lang="hu">Mr.President</sub-title>
   </programme>
-  <programme start="20261231190016 +0000" stop="20261231190300 +0000" channel="cell-fm">
+  <programme start="20261231190016 +0000" stop="20261231190306 +0000" channel="cell-fm">
     <title lang="hu">Nagy Bogi – Gyorsvonat</title>
     <sub-title lang="hu">Nagy Bogi</sub-title>
   </programme>
-  <programme start="20261231190300 +0000" stop="20261231190606 +0000" channel="cell-fm">
+  <programme start="20261231190306 +0000" stop="20261231190604 +0000" channel="cell-fm">
     <title lang="hu">Joel Corry &amp; Tom Grennan – Lionheart</title>
     <sub-title lang="hu">Joel Corry &amp; Tom Grennan</sub-title>
+  </programme>
+  <programme start="20261231190604 +0000" stop="20261231191006 +0000" channel="cell-fm">
+    <title lang="hu">Gabi – Nincs Bírás</title>
+    <sub-title lang="hu">Gabi</sub-title>
   </programme>
 </tv>
