@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/52022edb3db6f75fd91f6904-1798636013.jpg" />
+    <icon src="https://sendfm.com/hoes/dc1a81a61726836936027dd7c93ee6e9.jpg" />
   </channel>
-  <programme start="20261231182243 +0000" stop="20261231182552 +0000" channel="cell-fm">
-    <title lang="hu">BSW ft. Kristof Rebeka – Boldogtalanság</title>
-    <sub-title lang="hu">BSW ft. Kristof Rebeka</sub-title>
-  </programme>
   <programme start="20261231182552 +0000" stop="20261231182913 +0000" channel="cell-fm">
     <title lang="hu">Josh és Betti ft. Dj.Szatmári – Te csak játszol velem</title>
     <sub-title lang="hu">Josh és Betti ft. Dj.Szatmári</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Geszti feat. Péterfy Bori – Csak te meg én</title>
     <sub-title lang="hu">Geszti feat. Péterfy Bori</sub-title>
   </programme>
-  <programme start="20261231183714 +0000" stop="20261231184055 +0000" channel="cell-fm">
+  <programme start="20261231183714 +0000" stop="20261231184101 +0000" channel="cell-fm">
     <title lang="hu">Dua Lipa – Training Season</title>
     <sub-title lang="hu">Dua Lipa</sub-title>
   </programme>
-  <programme start="20261231184055 +0000" stop="20261231184517 +0000" channel="cell-fm">
+  <programme start="20261231184101 +0000" stop="20261231184516 +0000" channel="cell-fm">
     <title lang="hu">Lola – Lola</title>
     <sub-title lang="hu">Lola</sub-title>
+  </programme>
+  <programme start="20261231184516 +0000" stop="20261231185135 +0000" channel="cell-fm">
+    <title lang="hu">Lord – Vándor</title>
+    <sub-title lang="hu">Lord</sub-title>
   </programme>
 </tv>
