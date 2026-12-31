@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/d4542acf4ee76197c135f62f2a5ffece.jpg" />
+    <icon src="https://sendfm.com/hoes/af0b41953bf0a99253caba08c95cd04c.jpg" />
   </channel>
-  <programme start="20261231192256 +0000" stop="20261231192610 +0000" channel="cell-fm">
-    <title lang="hu">ValMar feat. Szikora Robi – Úristen</title>
-    <sub-title lang="hu">ValMar feat. Szikora Robi</sub-title>
-  </programme>
   <programme start="20261231192610 +0000" stop="20261231192903 +0000" channel="cell-fm">
     <title lang="hu">David Guetta – I'm Good</title>
     <sub-title lang="hu">David Guetta</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">La Bouche – You Won't Forget Me</title>
     <sub-title lang="hu">La Bouche</sub-title>
   </programme>
-  <programme start="20261231193655 +0000" stop="20261231194037 +0000" channel="cell-fm">
+  <programme start="20261231193655 +0000" stop="20261231194042 +0000" channel="cell-fm">
     <title lang="hu">Eldorado – Holnapután</title>
     <sub-title lang="hu">Eldorado</sub-title>
   </programme>
-  <programme start="20261231194037 +0000" stop="20261231194557 +0000" channel="cell-fm">
+  <programme start="20261231194042 +0000" stop="20261231194556 +0000" channel="cell-fm">
     <title lang="hu">Majka – Mindenki táncol</title>
     <sub-title lang="hu">Majka</sub-title>
+  </programme>
+  <programme start="20261231194556 +0000" stop="20261231194845 +0000" channel="cell-fm">
+    <title lang="hu">Veréb Tamás – Védőháló</title>
+    <sub-title lang="hu">Veréb Tamás</sub-title>
   </programme>
 </tv>
