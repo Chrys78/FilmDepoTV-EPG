@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/f0366359b4a1ea00dbf1f43ef8dac1a9.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/49e49d226d232c21e560f31e-1798717602.jpg" />
   </channel>
-  <programme start="20261231135719 +0000" stop="20261231135958 +0000" channel="cell-fm">
-    <title lang="hu">KAMRAD – Be Mine</title>
-    <sub-title lang="hu">KAMRAD</sub-title>
-  </programme>
   <programme start="20261231135958 +0000" stop="20261231140352 +0000" channel="cell-fm">
     <title lang="hu">Doja Cat – Say So</title>
     <sub-title lang="hu">Doja Cat</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">Justin Bieber – Ghost</title>
     <sub-title lang="hu">Justin Bieber</sub-title>
   </programme>
-  <programme start="20261231141152 +0000" stop="20261231141511 +0000" channel="cell-fm">
+  <programme start="20261231141152 +0000" stop="20261231141516 +0000" channel="cell-fm">
     <title lang="hu">Carrapicho – Chiki Chiki Ta</title>
     <sub-title lang="hu">Carrapicho</sub-title>
   </programme>
-  <programme start="20261231141511 +0000" stop="20261231141823 +0000" channel="cell-fm">
+  <programme start="20261231141516 +0000" stop="20261231141824 +0000" channel="cell-fm">
     <title lang="hu">ROAD – Világcsavargó</title>
     <sub-title lang="hu">ROAD</sub-title>
+  </programme>
+  <programme start="20261231141824 +0000" stop="20261231142204 +0000" channel="cell-fm">
+    <title lang="hu">SAM SMITH – Diamonds</title>
+    <sub-title lang="hu">SAM SMITH</sub-title>
   </programme>
 </tv>
