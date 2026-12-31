@@ -2,30 +2,30 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/a913cd06eca1c0830bff6819ada7c88a.jpg" />
+    <icon src="https://sendfm.com/hoes/ba57bb859fd3cfb1518bf01f1a2e7395.jpg" />
   </channel>
-  <programme start="20261231204809 +0000" stop="20261231205102 +0000" channel="cell-fm">
-    <title lang="hu">Alex Kenji – Bambole</title>
-    <sub-title lang="hu">Alex Kenji</sub-title>
+  <programme start="20261231223528 +0000" stop="20261231223844 +0000" channel="cell-fm">
+    <title lang="hu">KORDA GYÖRGY – REPTER</title>
+    <sub-title lang="hu">KORDA GYÖRGY</sub-title>
   </programme>
-  <programme start="20261231205102 +0000" stop="20261231205436 +0000" channel="cell-fm">
-    <title lang="hu">SAM SMITH – Diamonds</title>
-    <sub-title lang="hu">SAM SMITH</sub-title>
+  <programme start="20261231223844 +0000" stop="20261231224051 +0000" channel="cell-fm">
+    <title lang="hu">Dj Goja x Jason Derulo x Melody – Mi Chico</title>
+    <sub-title lang="hu">Dj Goja x Jason Derulo x Melody</sub-title>
   </programme>
-  <programme start="20261231205436 +0000" stop="20261231205851 +0000" channel="cell-fm">
-    <title lang="hu">Jennifer Lopez – I'm Into You ft. Lil Wayne</title>
-    <sub-title lang="hu">Jennifer Lopez</sub-title>
+  <programme start="20261231224051 +0000" stop="20261231224449 +0000" channel="cell-fm">
+    <title lang="hu">Doja Cat – Say So</title>
+    <sub-title lang="hu">Doja Cat</sub-title>
   </programme>
-  <programme start="20261231205851 +0000" stop="20261231210227 +0000" channel="cell-fm">
-    <title lang="hu">DR BRS X Fekete Vonat feat. Halott Pénz – Hol van az a lány</title>
-    <sub-title lang="hu">DR BRS X Fekete Vonat feat. Halott Pénz</sub-title>
+  <programme start="20261231224449 +0000" stop="20261231224724 +0000" channel="cell-fm">
+    <title lang="hu">KAMRAD – Be Mine</title>
+    <sub-title lang="hu">KAMRAD</sub-title>
   </programme>
-  <programme start="20261231210227 +0000" stop="20261231210625 +0000" channel="cell-fm">
-    <title lang="hu">4 F Club – Balatoni Láz</title>
-    <sub-title lang="hu">4 F Club</sub-title>
+  <programme start="20261231224724 +0000" stop="20261231224941 +0000" channel="cell-fm">
+    <title lang="hu">Roland Style – Gyorsvonat</title>
+    <sub-title lang="hu">Roland Style</sub-title>
   </programme>
-  <programme start="20261231210625 +0000" stop="20261231211110 +0000" channel="cell-fm">
-    <title lang="hu">Republic – 67-es út</title>
-    <sub-title lang="hu">Republic</sub-title>
+  <programme start="20261231224941 +0000" stop="20261231225220 +0000" channel="cell-fm">
+    <title lang="hu">BAYZI x Lendy – ÉJFÉL</title>
+    <sub-title lang="hu">BAYZI x Lendy</sub-title>
   </programme>
 </tv>
