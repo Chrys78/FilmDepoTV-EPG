@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/eee4a0c4da8ac7ee5c319c6125680af5.jpg" />
+    <icon src="https://sendfm.com/hoes/2f8140649fdc6738975846b37d4bfce6.jpg" />
   </channel>
-  <programme start="20261231185349 +0000" stop="20261231185624 +0000" channel="cell-fm">
-    <title lang="hu">JISOO – CLICK</title>
-    <sub-title lang="hu">JISOO</sub-title>
-  </programme>
   <programme start="20261231185624 +0000" stop="20261231190016 +0000" channel="cell-fm">
     <title lang="hu">Mr.President – Up 'n away</title>
     <sub-title lang="hu">Mr.President</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Joel Corry &amp; Tom Grennan – Lionheart</title>
     <sub-title lang="hu">Joel Corry &amp; Tom Grennan</sub-title>
   </programme>
-  <programme start="20261231190609 +0000" stop="20261231191005 +0000" channel="cell-fm">
+  <programme start="20261231190609 +0000" stop="20261231191010 +0000" channel="cell-fm">
     <title lang="hu">Gabi – Nincs Bírás</title>
     <sub-title lang="hu">Gabi</sub-title>
   </programme>
-  <programme start="20261231191005 +0000" stop="20261231191216 +0000" channel="cell-fm">
+  <programme start="20261231191010 +0000" stop="20261231191216 +0000" channel="cell-fm">
     <title lang="hu">Bruno x Spacc – Aha-aha</title>
     <sub-title lang="hu">Bruno x Spacc</sub-title>
+  </programme>
+  <programme start="20261231191216 +0000" stop="20261231191440 +0000" channel="cell-fm">
+    <title lang="hu">Eden Golan – Taxi</title>
+    <sub-title lang="hu">Eden Golan</sub-title>
   </programme>
 </tv>
