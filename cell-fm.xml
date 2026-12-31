@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/26d99997c6096120a7a83326-1798542895.jpg" />
+    <icon src="https://sendfm.com/hoes/1c10caebdcdd8205362baa8c3823decc.jpg" />
   </channel>
-  <programme start="20261231164858 +0000" stop="20261231165302 +0000" channel="cell-fm">
-    <title lang="hu">Ashe – Stop The Wedding!</title>
-    <sub-title lang="hu">Ashe</sub-title>
-  </programme>
   <programme start="20261231165302 +0000" stop="20261231165541 +0000" channel="cell-fm">
     <title lang="hu">Gombkötő Sára – Ne Hívj Haza</title>
     <sub-title lang="hu">Gombkötő Sára</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">Csinszka – Gyere Kicsi</title>
     <sub-title lang="hu">Csinszka</sub-title>
   </programme>
-  <programme start="20261231170137 +0000" stop="20261231170459 +0000" channel="cell-fm">
+  <programme start="20261231170137 +0000" stop="20261231170505 +0000" channel="cell-fm">
     <title lang="hu">Rapülők – Áj láv jú</title>
     <sub-title lang="hu">Rapülők</sub-title>
   </programme>
-  <programme start="20261231170459 +0000" stop="20261231170829 +0000" channel="cell-fm">
+  <programme start="20261231170505 +0000" stop="20261231170829 +0000" channel="cell-fm">
     <title lang="hu">Bruno Mars – I Just Might</title>
     <sub-title lang="hu">Bruno Mars</sub-title>
+  </programme>
+  <programme start="20261231170829 +0000" stop="20261231171123 +0000" channel="cell-fm">
+    <title lang="hu">Czeglady – Tiszta</title>
+    <sub-title lang="hu">Czeglady</sub-title>
   </programme>
 </tv>
