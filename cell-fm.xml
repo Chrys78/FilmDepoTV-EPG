@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/8fc7bd33025cc470f7e10847c65105c9.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/49e49d226d232c21e560f31e-1798717602.jpg" />
   </channel>
-  <programme start="20261231203146 +0000" stop="20261231203507 +0000" channel="cell-fm">
-    <title lang="hu">Bestiák – Fáj még, ha néha felhívsz</title>
-    <sub-title lang="hu">Bestiák</sub-title>
-  </programme>
   <programme start="20261231203507 +0000" stop="20261231203911 +0000" channel="cell-fm">
     <title lang="hu">REBECCA – ZATRA ANAO</title>
     <sub-title lang="hu">REBECCA</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">Sam Feldt – Heart Like Mine</title>
     <sub-title lang="hu">Sam Feldt</sub-title>
   </programme>
-  <programme start="20261231204437 +0000" stop="20261231204804 +0000" channel="cell-fm">
+  <programme start="20261231204437 +0000" stop="20261231204809 +0000" channel="cell-fm">
     <title lang="hu">Dj Szatmári feat Jucus – Égess el</title>
     <sub-title lang="hu">Dj Szatmári feat Jucus</sub-title>
   </programme>
-  <programme start="20261231204804 +0000" stop="20261231205058 +0000" channel="cell-fm">
+  <programme start="20261231204809 +0000" stop="20261231205057 +0000" channel="cell-fm">
     <title lang="hu">Alex Kenji – Bambole</title>
     <sub-title lang="hu">Alex Kenji</sub-title>
+  </programme>
+  <programme start="20261231205057 +0000" stop="20261231205437 +0000" channel="cell-fm">
+    <title lang="hu">SAM SMITH – Diamonds</title>
+    <sub-title lang="hu">SAM SMITH</sub-title>
   </programme>
 </tv>
