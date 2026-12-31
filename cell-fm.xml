@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/luister/cell-fm" />
+    <icon src="https://sendfm.com/hoes/0c858f0bf91b891edfdf416f48a3f699.jpg" />
   </channel>
-  <programme start="20261231163030 +0000" stop="20261231163336 +0000" channel="cell-fm">
-    <title lang="hu">KATSEYE – ANIMAL</title>
-    <sub-title lang="hu">KATSEYE</sub-title>
-  </programme>
   <programme start="20261231163336 +0000" stop="20261231163609 +0000" channel="cell-fm">
     <title lang="hu">Mollywood – Deák Ferenc</title>
     <sub-title lang="hu">Mollywood</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">OneRepublic – Counting Stars</title>
     <sub-title lang="hu">OneRepublic</sub-title>
   </programme>
-  <programme start="20261231164257 +0000" stop="20261231164624 +0000" channel="cell-fm">
+  <programme start="20261231164257 +0000" stop="20261231164629 +0000" channel="cell-fm">
     <title lang="hu">Soho Party – Szállj!</title>
     <sub-title lang="hu">Soho Party</sub-title>
   </programme>
-  <programme start="20261231164624 +0000" stop="20261231164855 +0000" channel="cell-fm">
+  <programme start="20261231164629 +0000" stop="20261231164853 +0000" channel="cell-fm">
     <title lang="hu">Ewing x Akan – Moretti</title>
     <sub-title lang="hu">Ewing x Akan</sub-title>
+  </programme>
+  <programme start="20261231164853 +0000" stop="20261231165256 +0000" channel="cell-fm">
+    <title lang="hu">Ashe – Stop The Wedding!</title>
+    <sub-title lang="hu">Ashe</sub-title>
   </programme>
 </tv>
