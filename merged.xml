@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/0c16db647e40b3488697c13beb8b5791.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/12730f20d2077941ff0bf266-1798537905.jpg" />
   </channel>
-  <programme start="20261231133116 +0000" stop="20261231133735 +0000" channel="cell-fm">
-    <title lang="hu">Vándor</title>
-    <sub-title lang="hu">Lord</sub-title>
-  </programme>
   <programme start="20261231133735 +0000" stop="20261231134021 +0000" channel="cell-fm">
     <title lang="hu">Snowman</title>
     <sub-title lang="hu">Sia</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Nélküled</title>
     <sub-title lang="hu">Ismerős Arcok</sub-title>
   </programme>
-  <programme start="20261231135115 +0000" stop="20261231135342 +0000" channel="cell-fm">
+  <programme start="20261231135115 +0000" stop="20261231135347 +0000" channel="cell-fm">
     <title lang="hu">Moretti</title>
     <sub-title lang="hu">Ewing x Akan</sub-title>
   </programme>
-  <programme start="20261231135342 +0000" stop="20261231135714 +0000" channel="cell-fm">
+  <programme start="20261231135347 +0000" stop="20261231135714 +0000" channel="cell-fm">
     <title lang="hu">Olyan Ő</title>
     <sub-title lang="hu">Bagossy Brothers Company</sub-title>
+  </programme>
+  <programme start="20261231135714 +0000" stop="20261231135950 +0000" channel="cell-fm">
+    <title lang="hu">Be Mine</title>
+    <sub-title lang="hu">KAMRAD</sub-title>
   </programme>
 </tv>
