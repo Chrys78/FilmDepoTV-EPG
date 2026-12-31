@@ -2,12 +2,8 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/27ff60811fda0b73b5214ef3e2031a2b.jpg" />
+    <icon src="https://sendfm.com/hoes/ba57bb859fd3cfb1518bf01f1a2e7395.jpg" />
   </channel>
-  <programme start="20261231143136 +0000" stop="20261231143421 +0000" channel="cell-fm">
-    <title lang="hu">Dzsúdló – STRESSZ</title>
-    <sub-title lang="hu">Dzsúdló</sub-title>
-  </programme>
   <programme start="20261231143421 +0000" stop="20261231143753 +0000" channel="cell-fm">
     <title lang="hu">Justice – Flower In A Hurricane</title>
     <sub-title lang="hu">Justice</sub-title>
@@ -20,12 +16,16 @@
     <title lang="hu">Tóth Abigel x Akcent – Sugar Daddy</title>
     <sub-title lang="hu">Tóth Abigel x Akcent</sub-title>
   </programme>
-  <programme start="20261231144246 +0000" stop="20261231144637 +0000" channel="cell-fm">
+  <programme start="20261231144246 +0000" stop="20261231144642 +0000" channel="cell-fm">
     <title lang="hu">Emergency House – Dübörög a ház</title>
     <sub-title lang="hu">Emergency House</sub-title>
   </programme>
-  <programme start="20261231144637 +0000" stop="20261231145015 +0000" channel="cell-fm">
+  <programme start="20261231144642 +0000" stop="20261231145015 +0000" channel="cell-fm">
     <title lang="hu">FLM – Ráncok a szemem alatt</title>
     <sub-title lang="hu">FLM</sub-title>
+  </programme>
+  <programme start="20261231145015 +0000" stop="20261231145254 +0000" channel="cell-fm">
+    <title lang="hu">BAYZI x Lendy – ÉJFÉL</title>
+    <sub-title lang="hu">BAYZI x Lendy</sub-title>
   </programme>
 </tv>
