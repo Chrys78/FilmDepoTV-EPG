@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/2a81d2e033434a8ca6d1de3b-1798535263.jpg" />
+    <icon src="https://sendfm.com/hoes/34282b096ef26f9838e7626031728993.jpg" />
   </channel>
-  <programme start="20261231202506 +0000" stop="20261231202909 +0000" channel="cell-fm">
-    <title lang="hu">José Feliciano – Por Qué Te Tengo Que Olvidar?</title>
-    <sub-title lang="hu">José Feliciano</sub-title>
-  </programme>
   <programme start="20261231202909 +0000" stop="20261231203146 +0000" channel="cell-fm">
     <title lang="hu">Sia – Showman</title>
     <sub-title lang="hu">Sia</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">REBECCA – ZATRA ANAO</title>
     <sub-title lang="hu">REBECCA</sub-title>
   </programme>
-  <programme start="20261231203911 +0000" stop="20261231204206 +0000" channel="cell-fm">
+  <programme start="20261231203911 +0000" stop="20261231204211 +0000" channel="cell-fm">
     <title lang="hu">Bereczki Zoltán – Kerek egész</title>
     <sub-title lang="hu">Bereczki Zoltán</sub-title>
   </programme>
-  <programme start="20261231204206 +0000" stop="20261231204435 +0000" channel="cell-fm">
+  <programme start="20261231204211 +0000" stop="20261231204431 +0000" channel="cell-fm">
     <title lang="hu">Sam Feldt – Heart Like Mine</title>
     <sub-title lang="hu">Sam Feldt</sub-title>
+  </programme>
+  <programme start="20261231204431 +0000" stop="20261231204805 +0000" channel="cell-fm">
+    <title lang="hu">Dj Szatmári feat Jucus – Égess el</title>
+    <sub-title lang="hu">Dj Szatmári feat Jucus</sub-title>
   </programme>
 </tv>
