@@ -225436,12 +225436,8 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/60c393f57bcf405ba857dd081650341f.jpg" />
+    <icon src="https://sendfm.com/hoes/eee4a0c4da8ac7ee5c319c6125680af5.jpg" />
   </channel>
-  <programme start="20261231185140 +0000" stop="20261231185349 +0000" channel="cell-fm">
-    <title lang="hu">BRUNO – ÖRDÖG NÓRIKA</title>
-    <sub-title lang="hu">BRUNO</sub-title>
-  </programme>
   <programme start="20261231185349 +0000" stop="20261231185624 +0000" channel="cell-fm">
     <title lang="hu">JISOO – CLICK</title>
     <sub-title lang="hu">JISOO</sub-title>
@@ -225454,12 +225450,16 @@
     <title lang="hu">Nagy Bogi – Gyorsvonat</title>
     <sub-title lang="hu">Nagy Bogi</sub-title>
   </programme>
-  <programme start="20261231190306 +0000" stop="20261231190604 +0000" channel="cell-fm">
+  <programme start="20261231190306 +0000" stop="20261231190609 +0000" channel="cell-fm">
     <title lang="hu">Joel Corry &amp; Tom Grennan – Lionheart</title>
     <sub-title lang="hu">Joel Corry &amp; Tom Grennan</sub-title>
   </programme>
-  <programme start="20261231190604 +0000" stop="20261231191006 +0000" channel="cell-fm">
+  <programme start="20261231190609 +0000" stop="20261231191005 +0000" channel="cell-fm">
     <title lang="hu">Gabi – Nincs Bírás</title>
     <sub-title lang="hu">Gabi</sub-title>
+  </programme>
+  <programme start="20261231191005 +0000" stop="20261231191216 +0000" channel="cell-fm">
+    <title lang="hu">Bruno x Spacc – Aha-aha</title>
+    <sub-title lang="hu">Bruno x Spacc</sub-title>
   </programme>
 </tv>
