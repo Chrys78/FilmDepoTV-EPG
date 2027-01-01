@@ -2,30 +2,30 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/2f8140649fdc6738975846b37d4bfce6.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/8afcc6b77653e7c923f0beea-1798544083.jpg" />
   </channel>
-  <programme start="20270101111043 +0000" stop="20270101111322 +0000" channel="cell-fm">
-    <title lang="hu">Gombkötő Sára – Ne Hívj Haza</title>
-    <sub-title lang="hu">Gombkötő Sára</sub-title>
+  <programme start="20270101184130 +0000" stop="20270101184500 +0000" channel="cell-fm">
+    <title lang="hu">Bruno Mars – I Just Might</title>
+    <sub-title lang="hu">Bruno Mars</sub-title>
   </programme>
-  <programme start="20270101111322 +0000" stop="20270101111746 +0000" channel="cell-fm">
-    <title lang="hu">Geszti feat. Péterfy Bori – Csak te meg én</title>
-    <sub-title lang="hu">Geszti feat. Péterfy Bori</sub-title>
+  <programme start="20270101184500 +0000" stop="20270101184753 +0000" channel="cell-fm">
+    <title lang="hu">Alex Kenji – Bambole</title>
+    <sub-title lang="hu">Alex Kenji</sub-title>
   </programme>
-  <programme start="20270101111746 +0000" stop="20270101112108 +0000" channel="cell-fm">
-    <title lang="hu">Carpe Diem – Álomhajó</title>
-    <sub-title lang="hu">Carpe Diem</sub-title>
+  <programme start="20270101184753 +0000" stop="20270101185207 +0000" channel="cell-fm">
+    <title lang="hu">Sub Bass Monster – Sebességmámor</title>
+    <sub-title lang="hu">Sub Bass Monster</sub-title>
   </programme>
-  <programme start="20270101112108 +0000" stop="20270101112552 +0000" channel="cell-fm">
-    <title lang="hu">Republic – 67-es út</title>
-    <sub-title lang="hu">Republic</sub-title>
+  <programme start="20270101185207 +0000" stop="20270101185548 +0000" channel="cell-fm">
+    <title lang="hu">Lotfi Begi x Náksi feat. ÁMOKFUTÓK, DR BRS – A hold dala</title>
+    <sub-title lang="hu">Lotfi Begi x Náksi feat. ÁMOKFUTÓK, DR BRS</sub-title>
   </programme>
-  <programme start="20270101112552 +0000" stop="20270101112838 +0000" channel="cell-fm">
-    <title lang="hu">Veréb Tamás – Védőháló</title>
-    <sub-title lang="hu">Veréb Tamás</sub-title>
+  <programme start="20270101185548 +0000" stop="20270101185819 +0000" channel="cell-fm">
+    <title lang="hu">HUGEL, SOLTO – Jamaican (Bam Bam)</title>
+    <sub-title lang="hu">HUGEL, SOLTO</sub-title>
   </programme>
-  <programme start="20270101112838 +0000" stop="20270101113102 +0000" channel="cell-fm">
-    <title lang="hu">Eden Golan – Taxi</title>
-    <sub-title lang="hu">Eden Golan</sub-title>
+  <programme start="20270101185819 +0000" stop="20270101190127 +0000" channel="cell-fm">
+    <title lang="hu">Ava Max – Maybe You're The Problem</title>
+    <sub-title lang="hu">Ava Max</sub-title>
   </programme>
 </tv>
