@@ -2,30 +2,30 @@
 <tv source-info-name="Cell FM" generator-info-name="Cell FM XMLTV updater">
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/ba57bb859fd3cfb1518bf01f1a2e7395.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/8d829229c6a6d32675230c2a-1798631348.jpg" />
   </channel>
-  <programme start="20261231223528 +0000" stop="20261231223844 +0000" channel="cell-fm">
-    <title lang="hu">KORDA GYÖRGY – REPTER</title>
-    <sub-title lang="hu">KORDA GYÖRGY</sub-title>
+  <programme start="20270101030354 +0000" stop="20270101030650 +0000" channel="cell-fm">
+    <title lang="hu">Timbaland – Apologize ft. OneRepublic</title>
+    <sub-title lang="hu">Timbaland</sub-title>
   </programme>
-  <programme start="20261231223844 +0000" stop="20261231224051 +0000" channel="cell-fm">
+  <programme start="20270101030650 +0000" stop="20270101031116 +0000" channel="cell-fm">
+    <title lang="hu">Ismerős Arcok – Nélküled</title>
+    <sub-title lang="hu">Ismerős Arcok</sub-title>
+  </programme>
+  <programme start="20270101031116 +0000" stop="20270101031401 +0000" channel="cell-fm">
+    <title lang="hu">Dzsúdló – STRESSZ</title>
+    <sub-title lang="hu">Dzsúdló</sub-title>
+  </programme>
+  <programme start="20270101031401 +0000" stop="20270101031613 +0000" channel="cell-fm">
     <title lang="hu">Dj Goja x Jason Derulo x Melody – Mi Chico</title>
     <sub-title lang="hu">Dj Goja x Jason Derulo x Melody</sub-title>
   </programme>
-  <programme start="20261231224051 +0000" stop="20261231224449 +0000" channel="cell-fm">
-    <title lang="hu">Doja Cat – Say So</title>
-    <sub-title lang="hu">Doja Cat</sub-title>
+  <programme start="20270101031613 +0000" stop="20270101031855 +0000" channel="cell-fm">
+    <title lang="hu">Veréb Tamás – Védőháló</title>
+    <sub-title lang="hu">Veréb Tamás</sub-title>
   </programme>
-  <programme start="20261231224449 +0000" stop="20261231224724 +0000" channel="cell-fm">
-    <title lang="hu">KAMRAD – Be Mine</title>
-    <sub-title lang="hu">KAMRAD</sub-title>
-  </programme>
-  <programme start="20261231224724 +0000" stop="20261231224941 +0000" channel="cell-fm">
-    <title lang="hu">Roland Style – Gyorsvonat</title>
-    <sub-title lang="hu">Roland Style</sub-title>
-  </programme>
-  <programme start="20261231224941 +0000" stop="20261231225220 +0000" channel="cell-fm">
-    <title lang="hu">BAYZI x Lendy – ÉJFÉL</title>
-    <sub-title lang="hu">BAYZI x Lendy</sub-title>
+  <programme start="20270101031855 +0000" stop="20270101032240 +0000" channel="cell-fm">
+    <title lang="hu">Khaled – C'est La Vie</title>
+    <sub-title lang="hu">Khaled</sub-title>
   </programme>
 </tv>
