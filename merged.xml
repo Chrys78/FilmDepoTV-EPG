@@ -236807,30 +236807,30 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/36a4edec86afb80d990f1a0a-1798717186.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/bb634e3866ea39fffab8c46c-1798552528.jpg" />
   </channel>
-  <programme start="20270102063933 +0000" stop="20270102064323 +0000" channel="cell-fm">
-    <title lang="hu">Zséda – A szürke patás</title>
-    <sub-title lang="hu">Zséda</sub-title>
+  <programme start="20270102140453 +0000" stop="20270102140714 +0000" channel="cell-fm">
+    <title lang="hu">DESH – APÁLY</title>
+    <sub-title lang="hu">DESH</sub-title>
   </programme>
-  <programme start="20270102064323 +0000" stop="20270102064629 +0000" channel="cell-fm">
-    <title lang="hu">KATSEYE – ANIMAL</title>
-    <sub-title lang="hu">KATSEYE</sub-title>
+  <programme start="20270102140714 +0000" stop="20270102141010 +0000" channel="cell-fm">
+    <title lang="hu">Czeglady – Tiszta</title>
+    <sub-title lang="hu">Czeglady</sub-title>
   </programme>
-  <programme start="20270102064629 +0000" stop="20270102065027 +0000" channel="cell-fm">
-    <title lang="hu">Doja Cat – Say So</title>
-    <sub-title lang="hu">Doja Cat</sub-title>
+  <programme start="20270102141010 +0000" stop="20270102141238 +0000" channel="cell-fm">
+    <title lang="hu">ATB x Topic x A7S – Your Love (9PM)</title>
+    <sub-title lang="hu">ATB x Topic x A7S</sub-title>
   </programme>
-  <programme start="20270102065027 +0000" stop="20270102065306 +0000" channel="cell-fm">
-    <title lang="hu">Gombkötő Sára – Ne Hívj Haza</title>
-    <sub-title lang="hu">Gombkötő Sára</sub-title>
+  <programme start="20270102141238 +0000" stop="20270102141609 +0000" channel="cell-fm">
+    <title lang="hu">Dj Szatmári feat Jucus – Égess el</title>
+    <sub-title lang="hu">Dj Szatmári feat Jucus</sub-title>
   </programme>
-  <programme start="20270102065306 +0000" stop="20270102065550 +0000" channel="cell-fm">
-    <title lang="hu">Jazzy, Spriitzz – Can't Deny It</title>
-    <sub-title lang="hu">Jazzy, Spriitzz</sub-title>
+  <programme start="20270102141609 +0000" stop="20270102141900 +0000" channel="cell-fm">
+    <title lang="hu">Bereczki Zoltán – Kerek egész</title>
+    <sub-title lang="hu">Bereczki Zoltán</sub-title>
   </programme>
-  <programme start="20270102065550 +0000" stop="20270102065922 +0000" channel="cell-fm">
-    <title lang="hu">Justin Bieber – Ghost</title>
-    <sub-title lang="hu">Justin Bieber</sub-title>
+  <programme start="20270102141900 +0000" stop="20270102142256 +0000" channel="cell-fm">
+    <title lang="hu">MILEY – Bass Persuades</title>
+    <sub-title lang="hu">MILEY</sub-title>
   </programme>
 </tv>
