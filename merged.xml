@@ -236807,30 +236807,30 @@
   </programme>
   <channel id="cell-fm">
     <display-name>Cell FM</display-name>
-    <icon src="https://sendfm.com/hoes/63dac8c4dec6d4c91c2b329c38178dc6.jpg" />
+    <icon src="https://stream2.sendfm.com/api/station/cell-fm/art/36a4edec86afb80d990f1a0a-1798717186.jpg" />
   </channel>
-  <programme start="20270102001432 +0000" stop="20270102001736 +0000" channel="cell-fm">
-    <title lang="hu">BSW ft. Kristof Rebeka – Boldogtalanság</title>
-    <sub-title lang="hu">BSW ft. Kristof Rebeka</sub-title>
+  <programme start="20270102063933 +0000" stop="20270102064323 +0000" channel="cell-fm">
+    <title lang="hu">Zséda – A szürke patás</title>
+    <sub-title lang="hu">Zséda</sub-title>
   </programme>
-  <programme start="20270102001736 +0000" stop="20270102002124 +0000" channel="cell-fm">
-    <title lang="hu">ZANZIBAR – Szerelemről szó sem volt</title>
-    <sub-title lang="hu">ZANZIBAR</sub-title>
+  <programme start="20270102064323 +0000" stop="20270102064629 +0000" channel="cell-fm">
+    <title lang="hu">KATSEYE – ANIMAL</title>
+    <sub-title lang="hu">KATSEYE</sub-title>
   </programme>
-  <programme start="20270102002124 +0000" stop="20270102002449 +0000" channel="cell-fm">
-    <title lang="hu">Carrapicho – Chiki Chiki Ta</title>
-    <sub-title lang="hu">Carrapicho</sub-title>
+  <programme start="20270102064629 +0000" stop="20270102065027 +0000" channel="cell-fm">
+    <title lang="hu">Doja Cat – Say So</title>
+    <sub-title lang="hu">Doja Cat</sub-title>
   </programme>
-  <programme start="20270102002449 +0000" stop="20270102002752 +0000" channel="cell-fm">
-    <title lang="hu">L.L. Junior x Brenka x LazLock – Mintha mellettem járnál</title>
-    <sub-title lang="hu">L.L. Junior x Brenka x LazLock</sub-title>
+  <programme start="20270102065027 +0000" stop="20270102065306 +0000" channel="cell-fm">
+    <title lang="hu">Gombkötő Sára – Ne Hívj Haza</title>
+    <sub-title lang="hu">Gombkötő Sára</sub-title>
   </programme>
-  <programme start="20270102002752 +0000" stop="20270102003134 +0000" channel="cell-fm">
-    <title lang="hu">Eldorado – Holnapután</title>
-    <sub-title lang="hu">Eldorado</sub-title>
+  <programme start="20270102065306 +0000" stop="20270102065550 +0000" channel="cell-fm">
+    <title lang="hu">Jazzy, Spriitzz – Can't Deny It</title>
+    <sub-title lang="hu">Jazzy, Spriitzz</sub-title>
   </programme>
-  <programme start="20270102003134 +0000" stop="20270102003527 +0000" channel="cell-fm">
-    <title lang="hu">Emergency House – Dübörög a ház</title>
-    <sub-title lang="hu">Emergency House</sub-title>
+  <programme start="20270102065550 +0000" stop="20270102065922 +0000" channel="cell-fm">
+    <title lang="hu">Justin Bieber – Ghost</title>
+    <sub-title lang="hu">Justin Bieber</sub-title>
   </programme>
 </tv>
